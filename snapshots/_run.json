@@ -1,22 +1,27 @@
 {
-  "ran_at": "2026-11-01T12:45:26.917Z",
+  "ran_at": "2026-12-02T01:17:50.376Z",
   "dry_run": false,
   "total": 45,
-  "ok": 43,
-  "failed": 2,
+  "ok": 45,
+  "failed": 0,
   "changed": [
     "edoeb-ki-und-datenschutz",
     "dpf-participant-list",
+    "eur-lex-ai-act-de",
+    "eur-lex-ai-act-en",
     "consilium-digital-omnibus-ai",
+    "anthropic-ai-fluency",
     "openai-business-data",
     "openai-dpa",
     "anthropic-regional-compliance",
     "anthropic-certifications",
     "google-cloud-dpa",
     "google-cloud-ml-locations",
-    "microsoft-dpa",
+    "microsoft-azure-openai-privacy",
     "mistral-home",
+    "aleph-alpha-pga",
     "aws-bedrock-security",
+    "swisscom-ai-platform",
     "infomaniak-trust",
     "huggingface-security",
     "cohere-trust",
@@ -32,8 +37,7 @@
     "bacs-woche-2024-14-deepfake-chef",
     "bacs-meldepflicht",
     "owasp-llm01-prompt-injection",
-    "owasp-llm06-excessive-agency",
-    "edoeb-leitfaden-meldung-art-24"
+    "owasp-llm06-excessive-agency"
   ],
   "results": [
     {
@@ -42,7 +46,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:43:07.423Z",
+      "last_ok_at": "2026-12-02T01:16:57.491Z",
       "fetched_url": "https://www.edoeb.admin.ch/de/ki-und-datenschutz",
       "attempt": "bot"
     },
@@ -52,7 +56,7 @@
       "http_status": 200,
       "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:43:09.008Z",
+      "last_ok_at": "2026-12-02T01:16:58.600Z",
       "fetched_url": "https://www.edoeb.admin.ch/de/update-geltendes-datenschutzgesetz-ist-auf-ki-direkt-anwendbar",
       "attempt": "bot"
     },
@@ -62,7 +66,7 @@
       "http_status": 200,
       "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:43:09.765Z",
+      "last_ok_at": "2026-12-02T01:16:59.202Z",
       "fetched_url": "https://www.edoeb.admin.ch/de/04042023-einsatz-von-chatgpt-und-vergleichbaren-ki-gestuetzten-anwendungen",
       "attempt": "bot"
     },
@@ -72,7 +76,7 @@
       "http_status": 200,
       "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:43:10.536Z",
+      "last_ok_at": "2026-12-02T01:16:59.860Z",
       "fetched_url": "https://www.edoeb.admin.ch/de/bekanntgabe-von-personendaten-ins-ausland",
       "attempt": "bot"
     },
@@ -82,7 +86,7 @@
       "http_status": 200,
       "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:43:11.313Z",
+      "last_ok_at": "2026-12-02T01:17:00.456Z",
       "fetched_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/de",
       "attempt": "bot"
     },
@@ -92,27 +96,29 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:43:12.727Z",
+      "last_ok_at": "2026-12-02T01:17:01.519Z",
       "fetched_url": "https://www.ftc.gov/business-guidance/privacy-security/data-privacy-framework",
       "attempt": "browser"
     },
     {
       "id": "eur-lex-ai-act-de",
-      "ok": false,
-      "http_status": 202,
-      "change": "kept",
-      "error": "HTTP 202 Accepted after 3 attempts (tried 3 URLs; last: https://eur-lex.europa.eu/eli/reg/2024/1689/oj/deu/pdf)",
-      "consecutive_failures": 2,
-      "last_ok_at": "2026-07-17T09:43:17.873Z"
+      "ok": true,
+      "http_status": 200,
+      "change": "changed",
+      "consecutive_failures": 0,
+      "last_ok_at": "2026-12-02T01:17:11.455Z",
+      "fetched_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32024R1689",
+      "attempt": "bot"
     },
     {
       "id": "eur-lex-ai-act-en",
-      "ok": false,
-      "http_status": 202,
-      "change": "kept",
-      "error": "HTTP 202 Accepted after 3 attempts (tried 3 URLs; last: https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng/pdf)",
-      "consecutive_failures": 2,
-      "last_ok_at": "2026-07-17T09:43:14.983Z"
+      "ok": true,
+      "http_status": 200,
+      "change": "changed",
+      "consecutive_failures": 0,
+      "last_ok_at": "2026-12-02T01:17:14.770Z",
+      "fetched_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+      "attempt": "bot"
     },
     {
       "id": "finma-guidance-08-2024-pdf",
@@ -120,7 +126,7 @@
       "http_status": 200,
       "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:44:45.040Z",
+      "last_ok_at": "2026-12-02T01:17:18.057Z",
       "fetched_url": "https://www.finma.ch/en/~/media/finma/dokumente/dokumentencenter/myfinma/4dokumentation/finma-aufsichtsmitteilungen/20241218-finma-aufsichtsmitteilung-08-2024.pdf",
       "attempt": "bot"
     },
@@ -130,7 +136,7 @@
       "http_status": 200,
       "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:44:47.306Z",
+      "last_ok_at": "2026-12-02T01:17:19.758Z",
       "fetched_url": "https://www.finma.ch/en/news/2024/12/20241218-mm-finma-am-08-24/",
       "attempt": "bot"
     },
@@ -140,7 +146,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:44:48.591Z",
+      "last_ok_at": "2026-12-02T01:17:20.868Z",
       "fetched_url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0359%28COD%29",
       "attempt": "bot"
     },
@@ -148,10 +154,10 @@
       "id": "anthropic-ai-fluency",
       "ok": true,
       "http_status": 200,
-      "change": "unchanged",
+      "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:44:50.445Z",
-      "fetched_url": "https://anthropic.skilljar.com/ai-fluency-framework-foundations",
+      "last_ok_at": "2026-12-02T01:17:23.253Z",
+      "fetched_url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
       "attempt": "bot"
     },
     {
@@ -160,9 +166,9 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:44:52.021Z",
+      "last_ok_at": "2026-12-02T01:17:23.791Z",
       "fetched_url": "https://openai.com/business-data/",
-      "attempt": "browser"
+      "attempt": "bot"
     },
     {
       "id": "openai-dpa",
@@ -170,9 +176,9 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:44:54.965Z",
+      "last_ok_at": "2026-12-02T01:17:24.291Z",
       "fetched_url": "https://openai.com/policies/data-processing-addendum/",
-      "attempt": "browser"
+      "attempt": "bot"
     },
     {
       "id": "anthropic-regional-compliance",
@@ -180,7 +186,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:44:57.693Z",
+      "last_ok_at": "2026-12-02T01:17:24.796Z",
       "fetched_url": "https://claude.com/regional-compliance",
       "attempt": "bot"
     },
@@ -190,7 +196,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:44:58.575Z",
+      "last_ok_at": "2026-12-02T01:17:25.551Z",
       "fetched_url": "https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained",
       "attempt": "bot"
     },
@@ -200,7 +206,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:44:59.822Z",
+      "last_ok_at": "2026-12-02T01:17:26.203Z",
       "fetched_url": "https://cloud.google.com/terms/data-processing-addendum",
       "attempt": "bot"
     },
@@ -210,7 +216,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:01.101Z",
+      "last_ok_at": "2026-12-02T01:17:27.255Z",
       "fetched_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/general/locations",
       "attempt": "bot"
     },
@@ -218,9 +224,9 @@
       "id": "microsoft-azure-openai-privacy",
       "ok": true,
       "http_status": 200,
-      "change": "unchanged",
+      "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:01.992Z",
+      "last_ok_at": "2026-12-02T01:17:28.878Z",
       "fetched_url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy",
       "attempt": "bot"
     },
@@ -228,9 +234,9 @@
       "id": "microsoft-dpa",
       "ok": true,
       "http_status": 200,
-      "change": "changed",
+      "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:02.640Z",
+      "last_ok_at": "2026-12-02T01:17:29.459Z",
       "fetched_url": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA",
       "attempt": "bot"
     },
@@ -240,7 +246,7 @@
       "http_status": 200,
       "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:04.283Z",
+      "last_ok_at": "2026-12-02T01:17:30.951Z",
       "fetched_url": "https://legal.mistral.ai/terms/data-processing-addendum/",
       "attempt": "bot"
     },
@@ -250,7 +256,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:05.277Z",
+      "last_ok_at": "2026-12-02T01:17:31.454Z",
       "fetched_url": "https://mistral.ai/",
       "attempt": "bot"
     },
@@ -258,9 +264,9 @@
       "id": "aleph-alpha-pga",
       "ok": true,
       "http_status": 200,
-      "change": "unchanged",
+      "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:05.870Z",
+      "last_ok_at": "2026-12-02T01:17:31.985Z",
       "fetched_url": "https://docs.aleph-alpha.com/verticals/pga.html",
       "attempt": "bot"
     },
@@ -270,7 +276,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:06.563Z",
+      "last_ok_at": "2026-12-02T01:17:32.445Z",
       "fetched_url": "https://aws.amazon.com/bedrock/security-compliance/",
       "attempt": "bot"
     },
@@ -280,7 +286,7 @@
       "http_status": 200,
       "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:07.097Z",
+      "last_ok_at": "2026-12-02T01:17:32.916Z",
       "fetched_url": "https://d1.awsstatic.com/legal/aws-gdpr/AWS_GDPR_DPA.pdf",
       "attempt": "bot"
     },
@@ -288,9 +294,9 @@
       "id": "swisscom-ai-platform",
       "ok": true,
       "http_status": 200,
-      "change": "unchanged",
+      "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:08.260Z",
+      "last_ok_at": "2026-12-02T01:17:33.476Z",
       "fetched_url": "https://www.swisscom.ch/en/business/enterprise/offer/platforms-applications/data-driven-business/swiss-ai-platform.html",
       "attempt": "bot"
     },
@@ -300,7 +306,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:09.979Z",
+      "last_ok_at": "2026-12-02T01:17:34.658Z",
       "fetched_url": "https://www.infomaniak.com/en/trust-center",
       "attempt": "bot"
     },
@@ -310,7 +316,7 @@
       "http_status": 200,
       "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:11.975Z",
+      "last_ok_at": "2026-12-02T01:17:36.180Z",
       "fetched_url": "https://www.infomaniak.com/documents/privacy/DPA/Data_Processing_Agreement_(DPA).pdf",
       "attempt": "bot"
     },
@@ -320,7 +326,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:12.583Z",
+      "last_ok_at": "2026-12-02T01:17:36.701Z",
       "fetched_url": "https://huggingface.co/docs/hub/main/security",
       "attempt": "bot"
     },
@@ -330,7 +336,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:13.123Z",
+      "last_ok_at": "2026-12-02T01:17:37.295Z",
       "fetched_url": "https://trustcenter.cohere.com/",
       "attempt": "bot"
     },
@@ -340,7 +346,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:14.320Z",
+      "last_ok_at": "2026-12-02T01:17:37.926Z",
       "fetched_url": "https://cohere.com/enterprise-data-commitments",
       "attempt": "bot"
     },
@@ -350,7 +356,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:14.887Z",
+      "last_ok_at": "2026-12-02T01:17:38.614Z",
       "fetched_url": "https://www.ibm.com/products/watsonx",
       "attempt": "bot"
     },
@@ -360,7 +366,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:16.044Z",
+      "last_ok_at": "2026-12-02T01:17:41.148Z",
       "fetched_url": "https://www.exoscale.com/compliance/",
       "attempt": "bot"
     },
@@ -370,7 +376,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:17.229Z",
+      "last_ok_at": "2026-12-02T01:17:42.087Z",
       "fetched_url": "https://www.exoscale.com/ai-cloud-infrastructure/",
       "attempt": "bot"
     },
@@ -380,7 +386,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:17.930Z",
+      "last_ok_at": "2026-12-02T01:17:42.712Z",
       "fetched_url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities",
       "attempt": "bot"
     },
@@ -390,7 +396,7 @@
       "http_status": 200,
       "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:18.895Z",
+      "last_ok_at": "2026-12-02T01:17:43.299Z",
       "fetched_url": "https://www.ovh.com/fr/support/documents_legaux/Annexe%20Traitement%20de%20donn%C3%A9es%20%C3%A0%20caract%C3%A8re%20personnel.pdf",
       "attempt": "bot"
     },
@@ -400,7 +406,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:20.196Z",
+      "last_ok_at": "2026-12-02T01:17:44.681Z",
       "fetched_url": "https://www.deepl.com/en/blog/expanding-deepl-data-infrastructure",
       "attempt": "bot"
     },
@@ -410,7 +416,7 @@
       "http_status": 200,
       "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:20.799Z",
+      "last_ok_at": "2026-12-02T01:17:45.339Z",
       "fetched_url": "https://www.deepl.com/en/pro-data-security",
       "attempt": "bot"
     },
@@ -418,9 +424,9 @@
       "id": "bacs-ceo-betrug",
       "ok": true,
       "http_status": 200,
-      "change": "new",
+      "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:21.363Z",
+      "last_ok_at": "2026-12-02T01:17:46.126Z",
       "fetched_url": "https://www.bacs.admin.ch/de/ceo-betrug",
       "attempt": "bot"
     },
@@ -428,9 +434,9 @@
       "id": "bacs-woche-2026-04-dringende-ueberweisung",
       "ok": true,
       "http_status": 200,
-      "change": "new",
+      "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:22.616Z",
+      "last_ok_at": "2026-12-02T01:17:47.010Z",
       "fetched_url": "https://www.bacs.admin.ch/de/26w4-de",
       "attempt": "bot"
     },
@@ -438,9 +444,9 @@
       "id": "bacs-woche-2024-14-deepfake-chef",
       "ok": true,
       "http_status": 200,
-      "change": "new",
+      "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:23.246Z",
+      "last_ok_at": "2026-12-02T01:17:47.599Z",
       "fetched_url": "https://www.bacs.admin.ch/de/24w14-de",
       "attempt": "bot"
     },
@@ -448,9 +454,9 @@
       "id": "bacs-meldepflicht",
       "ok": true,
       "http_status": 200,
-      "change": "new",
+      "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:23.883Z",
+      "last_ok_at": "2026-12-02T01:17:48.167Z",
       "fetched_url": "https://www.bacs.admin.ch/de/informationen-zur-meldepflicht",
       "attempt": "bot"
     },
@@ -458,9 +464,9 @@
       "id": "owasp-llm01-prompt-injection",
       "ok": true,
       "http_status": 200,
-      "change": "new",
+      "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:24.537Z",
+      "last_ok_at": "2026-12-02T01:17:48.732Z",
       "fetched_url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
       "attempt": "bot"
     },
@@ -468,9 +474,9 @@
       "id": "owasp-llm06-excessive-agency",
       "ok": true,
       "http_status": 200,
-      "change": "new",
+      "change": "changed",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:25.161Z",
+      "last_ok_at": "2026-12-02T01:17:49.212Z",
       "fetched_url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
       "attempt": "bot"
     },
@@ -478,27 +484,12 @@
       "id": "edoeb-leitfaden-meldung-art-24",
       "ok": true,
       "http_status": 200,
-      "change": "new",
+      "change": "unchanged",
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-01T12:45:25.600Z",
+      "last_ok_at": "2026-12-02T01:17:49.639Z",
       "fetched_url": "https://www.edoeb.admin.ch/dam/de/sd-web/T64CAUyvAMcF/1_2%20Leitfaden%20des%20ED%C3%96B%20betreffend%20die%20Meldung%20von%20Datensicherheitsverletzungen%20und%20Information%20der%20Betroffenen%20nach%20Art.%2024%20DSG_DE.pdf",
       "attempt": "bot"
     }
   ],
-  "failures": [
-    {
-      "id": "eur-lex-ai-act-de",
-      "http_status": 202,
-      "error": "HTTP 202 Accepted after 3 attempts (tried 3 URLs; last: https://eur-lex.europa.eu/eli/reg/2024/1689/oj/deu/pdf)",
-      "consecutive_failures": 2,
-      "last_ok_at": "2026-07-17T09:43:17.873Z"
-    },
-    {
-      "id": "eur-lex-ai-act-en",
-      "http_status": 202,
-      "error": "HTTP 202 Accepted after 3 attempts (tried 3 URLs; last: https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng/pdf)",
-      "consecutive_failures": 2,
-      "last_ok_at": "2026-07-17T09:43:14.983Z"
-    }
-  ]
+  "failures": []
 }

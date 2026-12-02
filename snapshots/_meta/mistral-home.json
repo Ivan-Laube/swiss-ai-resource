@@ -2,13 +2,13 @@
   "id": "mistral-home",
   "url": "https://mistral.ai/",
   "fetched_url": "https://mistral.ai/",
-  "fetched_at": "2026-11-01T12:45:05.277Z",
+  "fetched_at": "2026-12-02T01:17:31.454Z",
   "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
-  "sha256": "7b1ea420cd95898e182ca521a019c32840aad4931ddde15f46807ce810c878cd",
-  "byte_length": 5586,
+  "sha256": "619f4441f3002cc4985e5e3a2161fd322c4a460e51fd18f0211abc9cb900012f",
+  "byte_length": 5582,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:45:05.277Z",
+  "last_ok_at": "2026-12-02T01:17:31.454Z",
   "attempt": "bot"
 }

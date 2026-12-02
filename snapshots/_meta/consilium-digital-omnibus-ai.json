@@ -2,13 +2,13 @@
   "id": "consilium-digital-omnibus-ai",
   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0359%28COD%29",
   "fetched_url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0359%28COD%29",
-  "fetched_at": "2026-11-01T12:44:48.591Z",
+  "fetched_at": "2026-12-02T01:17:20.868Z",
   "http_status": 200,
   "content_type": "text/html;charset=UTF-8",
-  "sha256": "215021c9d69e5143c7662c4bdcd0dcb49dd2aa4019f3ebf31ebb0f9c4c094c15",
+  "sha256": "238b9051a7055c3cfad0068df8cfe67afd71db205f109198490d976dcec5b8ce",
   "byte_length": 9419,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:44:48.591Z",
+  "last_ok_at": "2026-12-02T01:17:20.868Z",
   "attempt": "bot"
 }

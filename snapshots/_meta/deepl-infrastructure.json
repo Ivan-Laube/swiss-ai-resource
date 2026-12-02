@@ -2,13 +2,13 @@
   "id": "deepl-infrastructure",
   "url": "https://www.deepl.com/en/blog/expanding-deepl-data-infrastructure",
   "fetched_url": "https://www.deepl.com/en/blog/expanding-deepl-data-infrastructure",
-  "fetched_at": "2026-11-01T12:45:20.196Z",
+  "fetched_at": "2026-12-02T01:17:44.681Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "9493f38054421d8b365ccec68c967cfd6dbf768d08d491772343c3f8d89e9614",
-  "byte_length": 7272,
+  "sha256": "7bf57ff980dd013db5753ea5e2f78ec93d2647f86d2c08e914baafe9dac6ec6d",
+  "byte_length": 7169,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:45:20.196Z",
+  "last_ok_at": "2026-12-02T01:17:44.681Z",
   "attempt": "bot"
 }

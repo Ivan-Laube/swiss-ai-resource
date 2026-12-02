@@ -1,6 +1,6 @@
 Skip to content
 
-Join us in Orlando, FL 10/11 – 10/15 @ InfoSec World 2026
+Join us in London, Black Hat Week on 12/9/2026 – Agentic AI Security Summit Europe 2026
 
 |
 
@@ -19,8 +19,13 @@ RESOURCES
 All
 LLM TOP 10
 
+LLM Top 10 for 2026
 LLM TOP 10 FOR 2025
 LLM TOP 10 FOR 2023/24
+
+AGENTIC TOP 10
+
+AGENTIC TOP 10 2026
 
 CHEAT SHEETS
 WHITEPAPERS
@@ -250,6 +255,8 @@ Leadership
 
 Volunteer Jobs
 
+PRIVACY
+
 Overview
 
 LLM Top 10
@@ -260,6 +267,8 @@ Landscape
 
 Glossary
 
+NEWSLETTER
+
 Roadmaps
 
 Resources
@@ -269,6 +278,8 @@ Sponsors
 Sponsorship
 
 Contribute
+
+CONTACT
 
 Newsroom
 

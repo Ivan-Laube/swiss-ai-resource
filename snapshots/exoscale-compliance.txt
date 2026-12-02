@@ -34,13 +34,29 @@ GPU Servers1 to 8 NVIDIA cards per instance
 
 Managed KubernetesExoscale runs the control plane
 
-Concrete AI OverviewThe whole AI suite at a glance
+GPU Models
+
+NVIDIA A3024 GB, for AI inference and HPC
+
+NVIDIA V10016 GB, for deep learning and training
+
+NVIDIA A4048 GB, for rendering, simulation and AI
+
+NVIDIA RTX 3080 Ti12 GB, for model training and image processing
+
+NVIDIA A500024 GB, liquid-cooled all-rounder
+
+NVIDIA RTX Pro 600096 GB, for AI, rendering and simulation
+
+NVIDIA B300288 GB per GPU, for AI training at scale
+
+Concrete AI OverviewNewThe whole AI suite at a glance
 
 Inference
 
-Dedicated InferenceAny model as an API on dedicated GPUs
+Dedicated InferenceNewAny model as an API on dedicated GPUs
 
-On-Demand InferencePay-as-you-go AI model catalog
+On-Demand InferenceNewPay-as-you-go AI model catalog
 
 GPUs and Databases
 
@@ -52,7 +68,7 @@ Object Storage
 
 Object StorageS3-compatible storage across 8 European zones
 
-Archival StorageCold archives and long-term backups
+Archival StorageNewCold archives and long-term backups
 
 Block Storage
 
@@ -62,21 +78,21 @@ Managed DatabasesPlans, pricing and how DBaaS works
 
 Relational
 
-PostgreSQLThe feature-rich open-source relational database
+Managed PostgreSQLThe feature-rich open-source relational database
 
-MySQLThe most widely deployed relational database
+Managed MySQLThe most widely deployed relational database
 
 NoSQL
 
-OpenSearchFull-text search, log analytics and dashboards
+Managed OpenSearchFull-text search, log analytics and dashboards
 
-ValkeyIn-memory key-value store for caching
+Managed ValkeyIn-memory key-value store for caching
 
 Streaming and Analytics
 
-KafkaEvent streaming for real-time pipelines
+Managed KafkaEvent streaming for real-time pipelines
 
-ClickHouseColumnar analytics at real-time speed
+Managed ClickHouseNewColumnar analytics at real-time speed
 
 Vector Databases
 
@@ -86,13 +102,17 @@ Vector SearchSemantic search over your own data
 
 Observability
 
-GrafanaDashboards for your metrics and logs
+Managed GrafanaDashboards for your metrics and logs
 
-ThanosLong-term storage for Prometheus metrics
+Managed ThanosLong-term storage for Prometheus metrics
 
 Networking OverviewExplore all networking products
 
-Virtual Private CloudSubnets, routing, Security Groups
+Private Networking
+
+VPCNewVirtual Private Cloud: subnets, routing, Security Groups
+
+DNS and Content Delivery
 
 DNSAnycast resolution at low latency
 
@@ -100,7 +120,7 @@ CDNDeliver content directly from your buckets
 
 Security OverviewEncryption, key management and keys you hold yourself
 
-Key Management ServiceCreate and control your own encryption keys
+Key Management ServiceNewCreate and control your own encryption keys
 
 IAMRoles, API keys and fine-grained access control
 
@@ -150,7 +170,7 @@ SupportSupport priorities and SLA
 
 Reference
 
-API ReferenceThe public Exoscale API
+APIThe public Exoscale API
 
 CLIManage your resources with the exo CLI
 
@@ -238,6 +258,8 @@ PricingRates per product, billed by the second
 
 Pricing CalculatorEstimate the cost of a deployment
 
+Advanced CalculatorA detailed estimate across all products
+
 Volume DiscountsReduced rates for larger volumes
 
 Log in
@@ -296,19 +318,35 @@ GPU Servers1 to 8 NVIDIA cards per instance
 
 Managed KubernetesExoscale runs the control plane
 
+GPU Models
+
+NVIDIA A3024 GB, for AI inference and HPC
+
+NVIDIA V10016 GB, for deep learning and training
+
+NVIDIA A4048 GB, for rendering, simulation and AI
+
+NVIDIA RTX 3080 Ti12 GB, for model training and image processing
+
+NVIDIA A500024 GB, liquid-cooled all-rounder
+
+NVIDIA RTX Pro 600096 GB, for AI, rendering and simulation
+
+NVIDIA B300288 GB per GPU, for AI training at scale
+
 Back to Products
 Concrete AI
 
 Concrete AI
 Our AI infrastructure suite, from GPUs to inference endpoints
 
-Concrete AI OverviewThe whole AI suite at a glance
+Concrete AI OverviewNewThe whole AI suite at a glance
 
 Inference
 
-Dedicated InferenceAny model as an API on dedicated GPUs
+Dedicated InferenceNewAny model as an API on dedicated GPUs
 
-On-Demand InferencePay-as-you-go AI model catalog
+On-Demand InferenceNewPay-as-you-go AI model catalog
 
 GPUs and Databases
 
@@ -326,7 +364,7 @@ Object Storage
 
 Object StorageS3-compatible storage across 8 European zones
 
-Archival StorageCold archives and long-term backups
+Archival StorageNewCold archives and long-term backups
 
 Block Storage
 
@@ -342,21 +380,21 @@ Managed DatabasesPlans, pricing and how DBaaS works
 
 Relational
 
-PostgreSQLThe feature-rich open-source relational database
+Managed PostgreSQLThe feature-rich open-source relational database
 
-MySQLThe most widely deployed relational database
+Managed MySQLThe most widely deployed relational database
 
 NoSQL
 
-OpenSearchFull-text search, log analytics and dashboards
+Managed OpenSearchFull-text search, log analytics and dashboards
 
-ValkeyIn-memory key-value store for caching
+Managed ValkeyIn-memory key-value store for caching
 
 Streaming and Analytics
 
-KafkaEvent streaming for real-time pipelines
+Managed KafkaEvent streaming for real-time pipelines
 
-ClickHouseColumnar analytics at real-time speed
+Managed ClickHouseNewColumnar analytics at real-time speed
 
 Vector Databases
 
@@ -366,9 +404,9 @@ Vector SearchSemantic search over your own data
 
 Observability
 
-GrafanaDashboards for your metrics and logs
+Managed GrafanaDashboards for your metrics and logs
 
-ThanosLong-term storage for Prometheus metrics
+Managed ThanosLong-term storage for Prometheus metrics
 
 Back to Products
 Networking
@@ -378,7 +416,11 @@ Connect, route and protect your traffic
 
 Networking OverviewExplore all networking products
 
-Virtual Private CloudSubnets, routing, Security Groups
+Private Networking
+
+VPCNewVirtual Private Cloud: subnets, routing, Security Groups
+
+DNS and Content Delivery
 
 DNSAnycast resolution at low latency
 
@@ -392,7 +434,7 @@ Keys, access and encryption
 
 Security OverviewEncryption, key management and keys you hold yourself
 
-Key Management ServiceCreate and control your own encryption keys
+Key Management ServiceNewCreate and control your own encryption keys
 
 IAMRoles, API keys and fine-grained access control
 
@@ -451,7 +493,7 @@ SupportSupport priorities and SLA
 
 Reference
 
-API ReferenceThe public Exoscale API
+APIThe public Exoscale API
 
 CLIManage your resources with the exo CLI
 
@@ -571,6 +613,8 @@ Pricing
 PricingRates per product, billed by the second
 
 Pricing CalculatorEstimate the cost of a deployment
+
+Advanced CalculatorA detailed estimate across all products
 
 Volume DiscountsReduced rates for larger volumes
 
@@ -753,103 +797,147 @@ Get in touch now!
 Thank you! We'll write back to you shortly!
 Something went wrong, please try again!
 
+Cloud Products
+
+Compute and AI
+
+Compute Instances
+
+GPU Servers
+
+Managed Kubernetes
+
+Concrete AINew
+
+Dedicated InferenceNew
+
+On-Demand InferenceNew
+
+Storage
+
+Object Storage
+
+Archival StorageNew
+
+Block Storage
+
+Backup Solutions
+
+DBaaS
+
+Managed PostgreSQL
+
+Managed MySQL
+
+Managed OpenSearch
+
+Managed Valkey
+
+Managed Kafka
+
+Managed ClickHouseNew
+
+Managed Grafana
+
+Managed Thanos
+
+Networking
+
+Networking Overview
+
+VPCNew
+
+DNS
+
+CDN
+
+Security
+
+Key Management ServiceNew
+
+IAM
+
+Audit Trails
+
+Encryption
+
+Browse All Products
+
+Exoscale and Resources
+
+Learn and Develop
+
+Documentation
+
+API
+
+Changelog
+
+Blog
+
+Academy
+
+Learning Center
+
+Events
+
+Trust and Compliance
+
+Compliance
+
+Security
+
+Data Portability
+
+Support
+
+Support Plans
+
+FAQ
+
+Status
+
+Report Abuse
+
+Partners
+
+Marketplace
+
+Partner Programs
+
+Value Added Partners
+
+Agents
+
+Technology Providers
+
+Pricing
+
+Pricing Overview
+
+Pricing Calculator
+
+Advanced Calculator
+
+Volume Discounts
+
 Exoscale
 
 About Us
 
 Jobs
 
-Sustainability
-
-Partner Programs
-
-Academy
-
-Events
-
-Contact
-
-Cloud Hosting
-
-Compute Instances
-
-Concrete AI
-
-Managed Kubernetes
-
-DBaaS
-
-Object Storage
-
-Block Storage
-
-GPU Servers
-
-Networking
-
-Virtual Private Cloud
-
-DNS
-
-CDN
-
-Infrastructure
-
-Templates
-
 Datacenters
 
-Security
-
-Compliance
-
-FAQ
-
-Status
-
-Resources
-
-Pricing
-
-Documentation
-
-API
-
-Blog
-
-Backup
-
-Marketplace
-
-Integrations
-
-Technology Providers
-
-Changelog
-
-Newsletter
-
-Support
-
-Data Portability
-
-Report Abuse
-
-Exoscale
-
-Boulevard de Grancy 19A
-1006
-–
-Lausanne
-Switzerland
+Sustainability
 
 Contact Us
 
-PrivacyTerms and ConditionsSLA
-
-Exoscale is a registered trademark
-of Akenes SA -
-Reg/VAT CHE-423.524.322
 © 2026 Exoscale
+Privacy
+Terms and Conditions
+SLA
+Data Processing Addendum
+End User Service Agreement (EUSA)
 
 Member of A1 Digital

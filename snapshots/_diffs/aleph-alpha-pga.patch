@@ -1,0 +1,13 @@
+Index: snapshots/aleph-alpha-pga.txt
+===================================================================
+--- snapshots/aleph-alpha-pga.txt
++++ snapshots/aleph-alpha-pga.txt
+@@ -40,6 +40,8 @@
+ 
+ Vertical AI solutions
+ 
++Inference API
++
+ API
+ 
+ Vertical AI Solutions

@@ -2,13 +2,13 @@
   "id": "swisscom-ai-platform",
   "url": "https://www.swisscom.ch/en/business/enterprise/offer/platforms-applications/data-driven-business/swiss-ai-platform.html",
   "fetched_url": "https://www.swisscom.ch/en/business/enterprise/offer/platforms-applications/data-driven-business/swiss-ai-platform.html",
-  "fetched_at": "2026-11-01T12:45:08.260Z",
+  "fetched_at": "2026-12-02T01:17:33.476Z",
   "http_status": 200,
   "content_type": "text/html;charset=utf-8",
-  "sha256": "0b9010f221e9be397cbe7d5d454228629f1ff1517c6d10cdbf76628cab787280",
-  "byte_length": 6101,
+  "sha256": "74643d5092c7d353fbb4e690b0c0af49cdf8487531f12adf65bc95bb37ed5fa3",
+  "byte_length": 6142,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:45:08.260Z",
+  "last_ok_at": "2026-12-02T01:17:33.476Z",
   "attempt": "bot"
 }

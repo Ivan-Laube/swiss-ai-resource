@@ -2,21 +2,42 @@ Index: snapshots/microsoft-azure-openai-privacy.txt
 ===================================================================
 --- snapshots/microsoft-azure-openai-privacy.txt
 +++ snapshots/microsoft-azure-openai-privacy.txt
-@@ -26,7 +26,7 @@
+@@ -111,12 +111,19 @@
+ Assistants API (preview). Learn more about how the Assistants API works. Some features of Assistants, such as Threads, store message history and other content.
+ Stored completions (preview). Stored completions stores input-output pairs from the customer's deployed Azure OpenAI models such as GPT-4o through the chat completions API and displays the pairs in the Foundry portal. This allows customers to build datasets with their production data, which can then be used for evaluating or fine-tuning models (as permitted in applicable Product Terms).
  
- Add
++Encryption of content stored by the Responses API
++For direct Responses API calls that persist message history and related content, the service manages the storage used for that content. The Responses API doesn't currently support bring-your-own-data storage for this service-managed state. This storage differs from storage configurations available through Foundry Agent Service.
++Content that the Responses API stores in Azure Cosmos DB or Azure Blob Storage is encrypted at rest. When customer-managed key encryption is configured for the resource and applies to that content, the service uses the resource's customer-managed encryption-key data-encryption key to encrypt it. When the Responses API loads the content from storage, it uses the corresponding data-encryption key to decrypt it. By default, persisted customer data is protected using Microsoft-managed keys.
++This section describes service-managed Responses API storage. It doesn't describe how an application protects data it retains itself, including encrypted reasoning items returned for stateless requests. For CMK prerequisites and coverage, see Customer-managed key encryption in Microsoft Foundry.
+ Preventing abuse
+ To reduce the risk of abusive or harmful use, Models sold by Azure includes abuse monitoring features. To learn more about abuse monitoring, see abuse monitoring.
+ Safety evaluations of fine-tuned models evaluate a fine-tuned model for potentially harmful responses using Azure's risk and safety metrics. Only the resulting assessment (deployable or not deployable) is logged by the service.
+ The Models sold by Azure abuse monitoring system is designed to detect and mitigate instances of recurring content and/or behaviors that suggest use of the service in a manner that may violate the code of conduct or other applicable product terms. As described here, the system employs algorithms and heuristics to detect indicators of potential abuse. When these indicators are detected, a sample of customer's prompts and completions may be selected for review. Review is conducted by automated means including by AI models such as LLMs by default, with additional reviews by human reviewers as necessary. Detailed information about automated review and human review is available at Abuse monitoring.
+ For automated review, customer's prompts and completions are not stored by the system or used to train the AI models or other systems. The abuse monitoring data store where prompts and completions are stored for human review is logically separated by customer resource (each request includes the resource ID of the customer's Foundry resource). A separate data store is located in each geography in which the model sold by Azure is available, and a customer's prompts and generated content are stored in the Azure geography where the customer's Foundry resource is deployed, within the Models sold by Azure service boundary. Human reviewers assessing potential abuse can access prompts and completions data only when that data has already been flagged by the abuse monitoring system, or when the prompts and completions are part of a potentially abusive pattern of use. The human reviewers are authorized Microsoft employees who access the data via point wise queries using request IDs, Secure Access Workstations (SAWs), and Just-In-Time (JIT) request approval granted by team managers. For Models sold by Azure deployed in the European Economic Area, the authorized Microsoft employees are located in the European Economic Area.
+ If the customer has been approved for modified abuse monitoring (learn more at Abuse Monitoring)), the data storage and human review process described above is not performed. However, automated review may still be conducted, leveraging algorithms including AI models that review prompts and completions at the time provided or generated, as applicable. If such automated review detects content potentially indicating severe or recurring abuse in the customer's subscription, the customer may be subject to limitations on access, as provided in the Product Terms for Responsible Use of Microsoft AI Services. The customer may also be asked to agree to have abuse monitoring with human review turned on to reduce the risk of future limitations on access (e.g., throttling and/or suspension of the account or subscription where abuse has been detected).
++What’s changing with Modified Abuse Monitoring
++Modified Abuse Monitoring will continue to apply to models made available before November 1, 2026 for customers with an existing approval, with no change to the functionality provided under that approval.
++For models made available on or after November 1, 2026, Modified Abuse Monitoring will no longer be available, beginning on a future date to be announced. From that date, these models will be subject to Microsoft’s updated approach to data retention, access, and safety monitoring, including for customers with an existing Modified Abuse Monitoring approval. Customers will receive at least 30 days’ notice before Modified Abuse Monitoring becomes unavailable for a given model.
  
--Add to plan
-+Add to Plans
+ Note
+ Azure Preview features, including Models sold by Azure in preview, may employ different privacy practices, including with respect to abuse monitoring. Previews may be subject to supplemental terms at: Supplemental Terms of use for Microsoft Azure Previews.
+@@ -162,6 +169,9 @@
+ Date
+ Changes
  
- Edit
++17 November 2026
++Updated Modified Abuse Monitoring program.
++
+ 3 October 2025
+ Expanded document to Models sold by Azure; separated Guardrails (previously content filters) and abuse monitoring sections; added clarifications on abuse monitoring and severe or recurring abuse.
  
-@@ -186,7 +186,7 @@
- Compare Foundry Models sold by Azure in Azure Government
- Limited access to Azure OpenAI Service
- Report abuse of Azure OpenAI Service through the Report Abuse Portal
--Report problematic to cscraireport@microsoft.com
-+Report a security or safety issue: Security researchers and customers play a crucial role in protecting AI. To report security vulnerabilities or safety problems in Foundry Models sold by Azure, go to the Microsoft Security Response Center (MSRC). Examples of vulnerabilities include prompt injection, unsafe output, and data exposure. When reporting a problem, include the model name and version, the steps that led to the problem, and the potential impact.
+@@ -211,7 +221,7 @@
+ Additional resources
  
- Feedback
+ Last updated on
+-2026-05-19
++2026-06-05
+ 
+ In this article
  

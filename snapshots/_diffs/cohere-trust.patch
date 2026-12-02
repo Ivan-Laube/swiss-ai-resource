@@ -2,22 +2,76 @@ Index: snapshots/cohere-trust.txt
 ===================================================================
 --- snapshots/cohere-trust.txt
 +++ snapshots/cohere-trust.txt
-@@ -192,7 +192,7 @@
- 
- Internal Control Policy
- 
--View 9 more controls
-+View 8 more controls
- Confidentiality
- 
- Data Classification Policy
-@@ -311,9 +311,6 @@
- Advisor Meetings on Security
- Senior management and/or board of directors meets at least annually to review business goals, company initiatives, resource needs, risk management activities, and other internal/external matters. The information security team meets at least annually to discuss security risks, roles & responsibilities, controls, changes, audit results and/or other matters as necessary.
- 
--Information Security Program Review
--Management is responsible for the design, implementation, and management of the organization’s security policies and procedures. The policies and procedures are reviewed by management at least annually.
+@@ -1,5 +1,3 @@
+-Cohere Inc | Trust Center
 -
- Disciplinary Action
- Personnel who violate information security policies are subject to disciplinary action and such disciplinary action is clearly documented in one or more policies.
+ Compliance
+ Resources
+ Subprocessors
+@@ -174,16 +172,16 @@
+ 
+ Configuration and Asset Management Policy
+ 
+-View 3 more controls
++View 2 more controls
+ Availability
+ 
+ Backup Restoration Testing
+ 
+ Automated Backup Process
+ 
+-Uptime and Availability Monitoring
++Testing the Business Continuity and Disaster Recovery Plan
+ 
+-View 2 more controls
++View 1 more control
+ Organizational Management
+ 
+ Acceptable Use Policy
+@@ -215,13 +213,13 @@
+ 
+ Risk Assessment
+ 
+-Vendor Risk Assessment
+-
+ Risk Assessment
+ 
+ Vendor Risk Management Policy
+ 
+-View 2 more controls
++Vendor Due Diligence Review
++
++View 1 more control
+ Network Security
+ 
+ Automated Alerting for Security Events
+@@ -259,9 +257,6 @@
+ Secure Development Policy
+ A Secure Development Policy defines the requirements for secure software and system development and maintenance.
+ 
+-Software Change Testing
+-Software changes are tested prior to being deployed into production.
+-
+ Segregation of Environments
+ Development, staging, and production environments are segregated.
+ 
+@@ -273,9 +268,6 @@
+ Automated Backup Process
+ Full backups are performed and retained in accordance with the Business Continuity and Disaster Recovery Policy.
+ 
+-Uptime and Availability Monitoring
+-System tools monitors for uptime and availability based on predetermined criteria.
+-
+ Testing the Business Continuity and Disaster Recovery Plan
+ The Business Continuity and Disaster Recovery Plan is periodically tested via tabletop exercises or equivalents. When necessary, Management makes changes to the Business Continuity and Disaster Recovery Plan based on the test results.
+ 
+@@ -346,9 +338,6 @@
+ 
+ Risk Assessment
+ 
+-Vendor Risk Assessment
+-New vendors are assessed in accordance with the Vendor Risk Management Policy prior to engaging with the vendor. Reassessment occurs at least annually.
+-
+ Risk Assessment
+ Formal risk assessments are performed, which includes the identification of relevant internal and external threats related to security, availability, confidentiality, and fraud, and an analysis of risks associated with those threats.
  

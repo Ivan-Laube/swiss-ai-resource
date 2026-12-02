@@ -2,16 +2,18 @@ Index: snapshots/ibm-watsonx-home.txt
 ===================================================================
 --- snapshots/ibm-watsonx-home.txt
 +++ snapshots/ibm-watsonx-home.txt
-@@ -187,12 +187,6 @@
+@@ -223,12 +223,10 @@
  
- For developers
+ AI academy
  
--Sample watsonx applications
--
--IBM's enterprise ready AI and data platform designed to leverage foundation models and machine learning
--
--For developers
--
- Sample watsonx code
+-Client stories
++Community
  
- Your launchpad to move faster, amplify impact, and deliver AI-driven solutions that set new standards - let’s take your business further
+-Documentation
+-
+ Blog
+ 
+-Community
++Documentation
+ 
+ *Accelerating software development with gen AI case study

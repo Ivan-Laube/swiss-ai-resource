@@ -1,5 +1,3 @@
-Cohere Inc | Trust Center
-
 Compliance
 Resources
 Subprocessors
@@ -174,16 +172,16 @@ Change Management Policy
 
 Configuration and Asset Management Policy
 
-View 3 more controls
+View 2 more controls
 Availability
 
 Backup Restoration Testing
 
 Automated Backup Process
 
-Uptime and Availability Monitoring
+Testing the Business Continuity and Disaster Recovery Plan
 
-View 2 more controls
+View 1 more control
 Organizational Management
 
 Acceptable Use Policy
@@ -215,13 +213,13 @@ Incident Response Plan
 
 Risk Assessment
 
-Vendor Risk Assessment
-
 Risk Assessment
 
 Vendor Risk Management Policy
 
-View 2 more controls
+Vendor Due Diligence Review
+
+View 1 more control
 Network Security
 
 Automated Alerting for Security Events
@@ -259,9 +257,6 @@ A Configuration and Asset Management Policy governs configurations for new sensi
 Secure Development Policy
 A Secure Development Policy defines the requirements for secure software and system development and maintenance.
 
-Software Change Testing
-Software changes are tested prior to being deployed into production.
-
 Segregation of Environments
 Development, staging, and production environments are segregated.
 
@@ -272,9 +267,6 @@ Backed-up data is restored to a non-production environment at least annually to 
 
 Automated Backup Process
 Full backups are performed and retained in accordance with the Business Continuity and Disaster Recovery Policy.
-
-Uptime and Availability Monitoring
-System tools monitors for uptime and availability based on predetermined criteria.
 
 Testing the Business Continuity and Disaster Recovery Plan
 The Business Continuity and Disaster Recovery Plan is periodically tested via tabletop exercises or equivalents. When necessary, Management makes changes to the Business Continuity and Disaster Recovery Plan based on the test results.
@@ -345,9 +337,6 @@ Incident Response Plan
 An Incident Response Plan outlines the process of identifying, prioritizing, communicating, assigning and tracking confirmed incidents through to resolution.
 
 Risk Assessment
-
-Vendor Risk Assessment
-New vendors are assessed in accordance with the Vendor Risk Management Policy prior to engaging with the vendor. Reassessment occurs at least annually.
 
 Risk Assessment
 Formal risk assessments are performed, which includes the identification of relevant internal and external threats related to security, availability, confidentiality, and fraud, and an analysis of risks associated with those threats.

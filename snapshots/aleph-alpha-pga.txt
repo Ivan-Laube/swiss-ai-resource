@@ -40,6 +40,8 @@ Installation & configuration
 
 Vertical AI solutions
 
+Inference API
+
 API
 
 Vertical AI Solutions

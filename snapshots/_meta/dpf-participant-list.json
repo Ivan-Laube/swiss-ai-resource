@@ -2,13 +2,13 @@
   "id": "dpf-participant-list",
   "url": "https://www.dataprivacyframework.gov/list",
   "fetched_url": "https://www.ftc.gov/business-guidance/privacy-security/data-privacy-framework",
-  "fetched_at": "2026-11-01T12:43:12.727Z",
+  "fetched_at": "2026-12-02T01:17:01.519Z",
   "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
-  "sha256": "8942301b3c458859c46e90c4d42c6f7b5a37ac4915b2fe66591366f50e65b00e",
-  "byte_length": 14565,
+  "sha256": "41a9056b893f228af24d5d01c5092130ca7e19391e685eca24ab558c9b341a38",
+  "byte_length": 14761,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:43:12.727Z",
+  "last_ok_at": "2026-12-02T01:17:01.519Z",
   "attempt": "browser"
 }

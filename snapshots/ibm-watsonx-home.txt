@@ -223,12 +223,10 @@ Explore more
 
 AI academy
 
-Client stories
-
-Documentation
+Community
 
 Blog
 
-Community
+Documentation
 
 *Accelerating software development with gen AI case study

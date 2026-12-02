@@ -2,13 +2,13 @@
   "id": "ibm-watsonx-home",
   "url": "https://www.ibm.com/watsonx",
   "fetched_url": "https://www.ibm.com/products/watsonx",
-  "fetched_at": "2026-11-01T12:45:14.887Z",
+  "fetched_at": "2026-12-02T01:17:38.614Z",
   "http_status": 200,
   "content_type": "text/html;charset=utf-8",
-  "sha256": "972f584fdefe211466d165e4315e9a9e7d902b4d9403127b17396063d8546a06",
-  "byte_length": 6266,
+  "sha256": "d51dfd1cfe3d1488ff5a32b1fcf32bf117bb9f87ed77347f8918f2c5be2d011f",
+  "byte_length": 6250,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:45:14.887Z",
+  "last_ok_at": "2026-12-02T01:17:38.614Z",
   "attempt": "bot"
 }

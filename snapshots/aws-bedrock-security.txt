@@ -32,9 +32,9 @@ Create account
 
 Explore topics
 
-re:Invent 2026
+AWS re:Invent Livestream
 
-The sessions are set and your seat is waiting. Register now
+Go beyond watching with guided labs and live Q&A
 
 Build & Deploy AI Agents
 
@@ -70,6 +70,7 @@ Security
 Compliance
 Trust Center
 Sustainability
+Our Impact
 Global Infrastructure
 Careers
 
@@ -132,8 +133,8 @@ Featured Products
 
 Get started with one of these featured services or browse allBrowse all products
 
-Amazon Quick
-AI-powered assistant for work with research, business insights, automation, and no-code app building
+AWS Quick
+The AI assistant built only for work
 
 Transform
 Eliminate tech debt with agentic AI to modernize legacy systems and code
@@ -142,7 +143,7 @@ Aurora
 Serverless relational database service for PostgreSQL, MySQL, and DSQL
 
 Amazon Bedrock
-The end-to-end platform for building generative AI applications and agents
+The trusted platform to run inference and build agents at scale
 
 Amazon Connect Customer
 AI-native solution for delivering exceptional experiences across customer interactions

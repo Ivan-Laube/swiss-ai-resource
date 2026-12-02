@@ -2,13 +2,13 @@
   "id": "edoeb-ki-und-datenschutz",
   "url": "https://www.edoeb.admin.ch/de/ki-und-datenschutz",
   "fetched_url": "https://www.edoeb.admin.ch/de/ki-und-datenschutz",
-  "fetched_at": "2026-11-01T12:43:07.423Z",
+  "fetched_at": "2026-12-02T01:16:57.491Z",
   "http_status": 200,
   "content_type": "text/html;charset=utf-8",
-  "sha256": "e921f344750004a8be28507d4b298876b91a0e21fa7dc759a32a7391fb56b97b",
-  "byte_length": 6115,
+  "sha256": "0281c49d36b04b5561bd6afb196e9e65e8aee56b846f94d97488cdefb9fe80ed",
+  "byte_length": 3780,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:43:07.423Z",
+  "last_ok_at": "2026-12-02T01:16:57.491Z",
   "attempt": "bot"
 }

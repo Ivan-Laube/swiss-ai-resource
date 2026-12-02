@@ -1,5 +1,5 @@
 {
-  "classified_at": "2026-11-01T12:45:41.258Z",
+  "classified_at": "2026-12-02T01:18:06.595Z",
   "dry_run": false,
   "model": "claude-sonnet-5",
   "sources": [
@@ -7,7 +7,7 @@
       "id": "edoeb-ki-und-datenschutz",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcEL5PSmUwFi9Cggjz3D\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yEj1gr3pTaKYuiZjp\"}",
       "confidence": "low",
       "dependent_pages": [
         "ndsg-ai-basics",
@@ -24,31 +24,80 @@
       "id": "dpf-participant-list",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcEL7VwtfDBsQzm56UZp\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yGjZXMuA5nwJ3PDWp\"}",
       "confidence": "low",
       "dependent_pages": [
         "us-hosted-llms-ndsg"
       ],
       "diff_stats": {
-        "additions": 4,
-        "deletions": 30,
+        "additions": 35,
+        "deletions": 9,
         "hunks": 4
       },
       "diff_truncated": false
     },
     {
-      "id": "consilium-digital-omnibus-ai",
+      "id": "eur-lex-ai-act-de",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcEL9ZU1B1KGHFEoaKPi\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yJoKwmcHdZQL3kpqN\"}",
+      "confidence": "low",
+      "dependent_pages": [
+        "eu-ai-act-swiss-exporters",
+        "ai-procurement-checklist"
+      ],
+      "diff_stats": {
+        "additions": 3954,
+        "deletions": 2688,
+        "hunks": 2
+      },
+      "diff_truncated": true
+    },
+    {
+      "id": "eur-lex-ai-act-en",
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yLpNHDkXa65xdPWub\"}",
       "confidence": "low",
       "dependent_pages": [
         "eu-ai-act-swiss-exporters"
       ],
       "diff_stats": {
-        "additions": 8,
-        "deletions": 6,
+        "additions": 3960,
+        "deletions": 2692,
         "hunks": 2
+      },
+      "diff_truncated": true
+    },
+    {
+      "id": "consilium-digital-omnibus-ai",
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yNovfeJLKQttsFSAC\"}",
+      "confidence": "low",
+      "dependent_pages": [
+        "eu-ai-act-swiss-exporters"
+      ],
+      "diff_stats": {
+        "additions": 2,
+        "deletions": 2,
+        "hunks": 2
+      },
+      "diff_truncated": false
+    },
+    {
+      "id": "anthropic-ai-fluency",
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yQqTsWpQVauCg1roS\"}",
+      "confidence": "low",
+      "dependent_pages": [
+        "ai-procurement-checklist"
+      ],
+      "diff_stats": {
+        "additions": 22,
+        "deletions": 196,
+        "hunks": 1
       },
       "diff_truncated": false
     },
@@ -56,7 +105,7 @@
       "id": "openai-business-data",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELBdVBY4BK1MDfekrz\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1ySt1QmqmpYK82n4ce\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
@@ -70,7 +119,7 @@
       "id": "openai-dpa",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELDgmFRhykVCnk3RZT\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yUsoz2jLRZa8FfAjJ\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
@@ -84,12 +133,12 @@
       "id": "anthropic-regional-compliance",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELFn1tKHuSbTb6zpTJ\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yWtMPynrc6b7PVBcH\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
         "additions": 2,
-        "deletions": 29,
+        "deletions": 2,
         "hunks": 1
       },
       "diff_truncated": true
@@ -98,7 +147,7 @@
       "id": "anthropic-certifications",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELHq3wWHybzqDVKJko\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yYtfCx8CBN9AvZUqy\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
@@ -112,13 +161,13 @@
       "id": "google-cloud-dpa",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELKvJw8X8gqYvGbaaR\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yatiABMTMQPfDmnUb\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 154,
-        "deletions": 84,
-        "hunks": 13
+        "additions": 10,
+        "deletions": 10,
+        "hunks": 10
       },
       "diff_truncated": false
     },
@@ -126,27 +175,27 @@
       "id": "google-cloud-ml-locations",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELN1KyAFPTQGWCCRJr\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1ycuFy2UdK1oBCX3VZ\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 7,
-        "deletions": 701,
-        "hunks": 5
+        "additions": 97,
+        "deletions": 115,
+        "hunks": 31
       },
       "diff_truncated": true
     },
     {
-      "id": "microsoft-dpa",
+      "id": "microsoft-azure-openai-privacy",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELQ84ZmEFXVJDBtpvh\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yesaDKiLf1x6vPQJk\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 283,
-        "deletions": 3,
-        "hunks": 4
+        "additions": 11,
+        "deletions": 1,
+        "hunks": 3
       },
       "diff_truncated": false
     },
@@ -154,13 +203,27 @@
       "id": "mistral-home",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELSFK1hYu5Dymzp4Tf\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1ygu7QBsfvL34Y8cvX\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 53,
-        "deletions": 267,
-        "hunks": 2
+        "additions": 10,
+        "deletions": 4,
+        "hunks": 3
+      },
+      "diff_truncated": false
+    },
+    {
+      "id": "aleph-alpha-pga",
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yitfBCcoeDixaxXh4\"}",
+      "confidence": "low",
+      "dependent_pages": [],
+      "diff_stats": {
+        "additions": 2,
+        "deletions": 0,
+        "hunks": 1
       },
       "diff_truncated": false
     },
@@ -168,13 +231,27 @@
       "id": "aws-bedrock-security",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELULpuEXmpynf5CtfX\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yktE7BPqvpGHGxtW5\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 9,
-        "deletions": 7,
-        "hunks": 3
+        "additions": 6,
+        "deletions": 5,
+        "hunks": 4
+      },
+      "diff_truncated": false
+    },
+    {
+      "id": "swisscom-ai-platform",
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1ynt2np3ibuX1rRZUp\"}",
+      "confidence": "low",
+      "dependent_pages": [],
+      "diff_stats": {
+        "additions": 2,
+        "deletions": 3,
+        "hunks": 1
       },
       "diff_truncated": false
     },
@@ -182,7 +259,7 @@
       "id": "infomaniak-trust",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELWT4rUhR5AdqF7iUF\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1ypvZEWsCe9ggD6fCo\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
@@ -196,12 +273,12 @@
       "id": "huggingface-security",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELYWbxWhvH6cyMDWUZ\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yrucvKUzNpJXnEUwE\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 2,
-        "deletions": 2,
+        "additions": 1,
+        "deletions": 1,
         "hunks": 1
       },
       "diff_truncated": false
@@ -210,13 +287,13 @@
       "id": "cohere-trust",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELaZsVPALpLkQN61Ek\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1ytvAqeLBLNCrJ9qM5\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 1,
-        "deletions": 4,
-        "hunks": 2
+        "additions": 6,
+        "deletions": 17,
+        "hunks": 6
       },
       "diff_truncated": false
     },
@@ -224,7 +301,7 @@
       "id": "cohere-enterprise-data",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELcg7pB6HxLYbocuWu\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yvwxbiu6zJjvQJQCQ\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
@@ -238,12 +315,12 @@
       "id": "ibm-watsonx-home",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELejPnw9tXDpB7nLXB\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1yxykMaf61qFEBi7vk\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 0,
-        "deletions": 6,
+        "additions": 2,
+        "deletions": 4,
         "hunks": 1
       },
       "diff_truncated": false
@@ -252,13 +329,13 @@
       "id": "exoscale-compliance",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELgnBTM5oYpC9zUrPq\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1z122qnvN3tDy513YB\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 10,
-        "deletions": 6,
-        "hunks": 5
+        "additions": 161,
+        "deletions": 73,
+        "hunks": 15
       },
       "diff_truncated": false
     },
@@ -266,13 +343,13 @@
       "id": "exoscale-ai",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELipi12zNR1j4eDNC8\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1z32Kp5So3bSN9hBAJ\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 10,
-        "deletions": 6,
-        "hunks": 5
+        "additions": 161,
+        "deletions": 73,
+        "hunks": 15
       },
       "diff_truncated": false
     },
@@ -280,13 +357,13 @@
       "id": "ovhcloud-ai-endpoints",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELksVNiDU7FaRBVdhg\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1z5291tm5RNAJ51hi6\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
-        "additions": 2,
-        "deletions": 2,
-        "hunks": 2
+        "additions": 3,
+        "deletions": 3,
+        "hunks": 3
       },
       "diff_truncated": true
     },
@@ -294,7 +371,7 @@
       "id": "deepl-infrastructure",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELnvGv38RLydBLgNpN\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1z72g7UPVqYipwFKjR\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
@@ -308,7 +385,7 @@
       "id": "deepl-pro-security",
       "status": "classified",
       "classification": "material",
-      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgcELq1GvNLV6CHhiw5KT\"}",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1z92jfdQ5kx92pZhXG\"}",
       "confidence": "low",
       "dependent_pages": [],
       "diff_stats": {
@@ -320,79 +397,105 @@
     },
     {
       "id": "bacs-ceo-betrug",
-      "status": "baseline",
-      "classification": null,
-      "rationale": null,
-      "confidence": null,
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zBwcMrsF4PfsJf6He\"}",
+      "confidence": "low",
       "dependent_pages": [
         "ai-security-risks"
-      ]
+      ],
+      "diff_stats": {
+        "additions": 1,
+        "deletions": 1,
+        "hunks": 1
+      },
+      "diff_truncated": false
     },
     {
       "id": "bacs-woche-2026-04-dringende-ueberweisung",
-      "status": "baseline",
-      "classification": null,
-      "rationale": null,
-      "confidence": null,
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zDyt5RzqM5ihYHv4H\"}",
+      "confidence": "low",
       "dependent_pages": [
         "ai-security-risks"
-      ]
+      ],
+      "diff_stats": {
+        "additions": 1,
+        "deletions": 1,
+        "hunks": 1
+      },
+      "diff_truncated": false
     },
     {
       "id": "bacs-woche-2024-14-deepfake-chef",
-      "status": "baseline",
-      "classification": null,
-      "rationale": null,
-      "confidence": null,
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zFzgNFB7EBg3uQf6s\"}",
+      "confidence": "low",
       "dependent_pages": [
         "ai-security-risks"
-      ]
+      ],
+      "diff_stats": {
+        "additions": 1,
+        "deletions": 1,
+        "hunks": 1
+      },
+      "diff_truncated": false
     },
     {
       "id": "bacs-meldepflicht",
-      "status": "baseline",
-      "classification": null,
-      "rationale": null,
-      "confidence": null,
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zHzjyRswfdNcTEMZ7\"}",
+      "confidence": "low",
       "dependent_pages": [
         "ai-security-risks"
-      ]
+      ],
+      "diff_stats": {
+        "additions": 1,
+        "deletions": 1,
+        "hunks": 1
+      },
+      "diff_truncated": false
     },
     {
       "id": "owasp-llm01-prompt-injection",
-      "status": "baseline",
-      "classification": null,
-      "rationale": null,
-      "confidence": null,
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zKz3xdktGnikWVsNw\"}",
+      "confidence": "low",
       "dependent_pages": [
         "ai-security-risks"
-      ]
+      ],
+      "diff_stats": {
+        "additions": 12,
+        "deletions": 1,
+        "hunks": 5
+      },
+      "diff_truncated": false
     },
     {
       "id": "owasp-llm06-excessive-agency",
-      "status": "baseline",
-      "classification": null,
-      "rationale": null,
-      "confidence": null,
+      "status": "classified",
+      "classification": "material",
+      "rationale": "Parse/API failure; fail-safe to material: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zN1b4TTzJVX5t7m29\"}",
+      "confidence": "low",
       "dependent_pages": [
         "ai-security-risks"
-      ]
-    },
-    {
-      "id": "edoeb-leitfaden-meldung-art-24",
-      "status": "baseline",
-      "classification": null,
-      "rationale": null,
-      "confidence": null,
-      "dependent_pages": [
-        "ai-security-risks"
-      ]
+      ],
+      "diff_stats": {
+        "additions": 12,
+        "deletions": 1,
+        "hunks": 5
+      },
+      "diff_truncated": false
     }
   ],
   "summary": {
-    "material": 22,
+    "material": 33,
     "cosmetic": 0,
-    "baseline": 7,
+    "baseline": 0,
     "skipped": 0,
     "failed": 0
   }

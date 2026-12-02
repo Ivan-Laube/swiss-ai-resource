@@ -2,13 +2,13 @@
   "id": "bacs-woche-2026-04-dringende-ueberweisung",
   "url": "https://www.bacs.admin.ch/de/26w4-de",
   "fetched_url": "https://www.bacs.admin.ch/de/26w4-de",
-  "fetched_at": "2026-11-01T12:45:22.616Z",
+  "fetched_at": "2026-12-02T01:17:47.010Z",
   "http_status": 200,
   "content_type": "text/html;charset=utf-8",
-  "sha256": "b9daa5fc42696a44a4add6269a9aaf29cb43542c8a9c8d1477c1bbbc33d64403",
-  "byte_length": 6897,
+  "sha256": "0d9c7c4063fa76ca95d7b17d56af045d59ff85dc8aef70542d6e43930dd6c542",
+  "byte_length": 6911,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:45:22.616Z",
+  "last_ok_at": "2026-12-02T01:17:47.010Z",
   "attempt": "bot"
 }

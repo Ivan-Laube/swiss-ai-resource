@@ -2,13 +2,13 @@
   "id": "google-cloud-ml-locations",
   "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/general/locations",
   "fetched_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/general/locations",
-  "fetched_at": "2026-11-01T12:45:01.101Z",
+  "fetched_at": "2026-12-02T01:17:27.255Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "b9eae45c315afe5e6a3728e17f0bb2a668076bc7a4bee5f4a884558b8a68ba48",
-  "byte_length": 30937,
+  "sha256": "2a4b195504c82956d78e76b6e943246837197826638f4752b6eed5d7137a9474",
+  "byte_length": 33218,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:45:01.101Z",
+  "last_ok_at": "2026-12-02T01:17:27.255Z",
   "attempt": "bot"
 }

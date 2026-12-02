@@ -2,13 +2,13 @@
   "id": "aws-bedrock-security",
   "url": "https://aws.amazon.com/bedrock/security-compliance/",
   "fetched_url": "https://aws.amazon.com/bedrock/security-compliance/",
-  "fetched_at": "2026-11-01T12:45:06.563Z",
+  "fetched_at": "2026-12-02T01:17:32.445Z",
   "http_status": 200,
   "content_type": "text/html;charset=utf-8",
-  "sha256": "0a5b00abb2dcffddbe6f8673eb014e540fc5176e355683b1da5683780ec5daac",
-  "byte_length": 8458,
+  "sha256": "fcab3630a62441c4b32f4d0b242a31ed00ef5d3fe9b14365b4e7496fb6009e23",
+  "byte_length": 8390,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:45:06.563Z",
+  "last_ok_at": "2026-12-02T01:17:32.445Z",
   "attempt": "bot"
 }

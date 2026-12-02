@@ -176,6 +176,8 @@ Glossary
 
 Billing questions
 
+Agent Gateway regulatory compliance
+
 Agent-related support and resources
 Quotas and system limitsSupported locationsGet help for agents
 
@@ -294,8 +296,8 @@ Support for Gemini Enterprise Agent Platform machine learning features varies by
 This page lists the availability of specific features across different
 regions. Google stores and
 processes your data only in the region that you specify for all features
-of Agent Platform except for data labeling tasks and any feature
-in experimental or preview launch status.
+of Agent Platform except for any feature in
+experimental or preview launch status.
 
 To see where Google and partner models and generative AI features are
 supported, see
@@ -427,7 +429,7 @@ locations
 The following sortable table lets you select different options to see where
 Agent Platform features are available.
 For example, to see a list of regions
-where Agent Platform Feature Store is available in Europe,
+where Feature Store on Gemini Enterprise Agent Platform is available in Europe,
 you can select Europe from the Select a location
 drop-down menu, and Agent Platform Feature Store
 from the Select a feature drop-down menu.
@@ -439,26 +441,7 @@ Middle East
 North America
 South America
 
-AutoML for image data
-AutoML for tabular data
-AutoML Forecasting
-Custom model batch inference
-Custom model online inference
-Custom model training
-Data labeling
-Model Monitoring
-Model Registry
-Agent Platform Vertex AI Neural Architecture Search
-Ray on Agent Platform
-Vector Search
-Agent Runtime
-Gemini Enterprise Agent Platform Experiments
-Agent Platform Feature Store
-Agent Platform Pipelines
-Vertex AI TensorBoard
-Agent Platform Vizier
-Vertex Explainable AI
-Agent Platform ML Metadata
+Agent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for image dataAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
 Clear all
 
@@ -466,85 +449,84 @@ Region
 Location
 Features
 
-asia-east1Changhua County, Taiwan, Asia PacificAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingData labelingModel MonitoringModel RegistryNeural Architecture SearchVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+asia-east1Changhua County, Taiwan, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-africa-south1Johannesburg, South Africa, AfricaCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+africa-south1Johannesburg, South Africa, AfricaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryRay on Agent PlatformVertex AI TensorBoardVertex Explainable AI
 
-asia-east2Hong Kong, Asia PacificAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+asia-east2Hong Kong, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-asia-northeast1Tokyo, Japan, Asia PacificAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+asia-northeast1Tokyo, Japan, Asia PacificAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-asia-northeast2Osaka, Japan, Asia PacificAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchAgent Platform PipelinesVertex AI TensorBoardAgent Platform Vizier
+asia-northeast2Osaka, Japan, Asia PacificAgent Platform Feature Store1Agent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoard
 
-asia-northeast3Seoul, South Korea, Asia PacificAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+asia-northeast3Seoul, South Korea, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-asia-south1Mumbai, India, Asia PacificAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+asia-south1Mumbai, India, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-asia-southeast1Jurong West, Singapore, Asia PacificAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryNeural Architecture SearchVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+asia-southeast1Jurong West, Singapore, Asia PacificAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-asia-southeast2Jakarta, Indonesia, Asia PacificAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+asia-southeast2Jakarta, Indonesia, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-australia-southeast1Sydney, Australia, Asia PacificAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+australia-southeast1Sydney, Australia, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-australia-southeast2Melbourne, Australia, Asia PacificAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchAgent Platform PipelinesVertex AI TensorBoardAgent Platform Vizier
+australia-southeast2Melbourne, Australia, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoard
 
-europe-central2Low CO2Warsaw, Poland, EuropeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+europe-central2Low CO2Warsaw, Poland, EuropeAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-europe-north1Low CO2Hamina, Finland, EuropeAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchAgent Platform PipelinesVertex AI TensorBoardAgent Platform Vizier
+europe-north1Low CO2Hamina, Finland, EuropeAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoard
 
-europe-southwest1Low CO2Madrid, Spain, EuropeAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+europe-southwest1Low CO2Madrid, Spain, EuropeAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoardVertex Explainable AI
 
-europe-west1Low CO2St. Ghislain, Belgium, EuropeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryNeural Architecture SearchVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+europe-west1Low CO2St. Ghislain, Belgium, EuropeAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-europe-west2Low CO2London, England, EuropeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingData labelingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+europe-west2Low CO2London, England, EuropeAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-europe-west3Frankfurt, Germany, EuropeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingData labelingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+europe-west3Frankfurt, Germany, EuropeAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-europe-west4Low CO2Eemshaven, Netherlands, EuropeAutoML for image dataAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingData labelingModel MonitoringModel RegistryNeural Architecture SearchVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+europe-west4Low CO2Eemshaven, Netherlands, EuropeAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for image dataAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-europe-west6Low CO2Zürich, Switzerland, EuropeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+europe-west6Low CO2Zürich, Switzerland, EuropeAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-europe-west8Low CO2Milan, Italy, EuropeAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchAgent Platform PipelinesVertex AI TensorBoardAgent Platform Vizier
+europe-west8Low CO2Milan, Italy, EuropeAgent Platform Feature Store1Agent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoard
 
-europe-west9Low CO2Paris, France, EuropeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+europe-west9Low CO2Paris, France, EuropeAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryVector SearchVertex AI TensorBoardVertex Explainable AI
 
-europe-west12Low CO2Turin, Italy, EuropeAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+europe-west12Low CO2Turin, Italy, EuropeAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryRay on Agent PlatformVertex AI TensorBoardVertex Explainable AI
 
-me-central1Doha, Qatar, Middle EastCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+me-central1Doha, Qatar, Middle EastAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-me-central2Dammam, Saudi Arabia, Middle EastCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+me-central2Dammam, Saudi Arabia, Middle EastAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-me-west1Tel Aviv, Israel, Middle EastAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+me-west1Tel Aviv, Israel, Middle EastAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-northamerica-northeast1Low CO2Montréal, Québec, North AmericaAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+northamerica-northeast1Low CO2Montréal, Québec, North AmericaAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-northamerica-northeast2Low CO2Toronto, Ontario, North AmericaAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+northamerica-northeast2Low CO2Toronto, Ontario, North AmericaAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-southamerica-east1Low CO2Osasco, São Paulo, Brazil, South AmericaAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+southamerica-east1Low CO2Osasco, São Paulo, Brazil, South AmericaAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-southamerica-west1Low CO2Santiago, Chile, South AmericaAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchAgent Platform PipelinesVertex AI TensorBoardAgent Platform Vizier
+southamerica-west1Low CO2Santiago, Chile, South AmericaAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoard
 
-us-central1Low CO2Council Bluffs, Iowa, North AmericaAutoML for image dataAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingData labelingModel MonitoringModel RegistryNeural Architecture SearchVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+us-central1Low CO2Council Bluffs, Iowa, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for image dataAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-us-east1Moncks Corner, South Carolina, North AmericaAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryNeural Architecture SearchVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+us-east1Moncks Corner, South Carolina, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-us-east4Ashburn, Virginia, North AmericaAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryNeural Architecture SearchVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+us-east4Ashburn, Virginia, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-us-east5Columbus, Ohio, North AmericaCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+us-east5Columbus, Ohio, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryRay on Agent PlatformVertex AI TensorBoardVertex Explainable AI
 
-us-south1Low CO2Dallas, Texas, North AmericaAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+us-south1Low CO2Dallas, Texas, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-us-west1Low CO2The Dalles, Oregon, North AmericaAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryNeural Architecture SearchVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+us-west1Low CO2The Dalles, Oregon, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-us-west2Los Angeles, California, North AmericaAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+us-west2Los Angeles, California, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-us-west3Salt Lake City, Utah, North AmericaAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+us-west3Salt Lake City, Utah, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-us-west4Las Vegas, Nevada, North AmericaAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingModel MonitoringModel RegistryVector SearchGemini Enterprise Agent Platform ExperimentsAgent Platform PipelinesVertex AI TensorBoardAgent Platform VizierVertex Explainable AI
+us-west4Las Vegas, Nevada, North AmericaAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
 
-* Cells marked with asterisks represent
-regions where the service is available through the Agent Platform API but not
-in the Google Cloud console.
+The service is available through the Agent Platform API but not in the
+Google Cloud console.
 
 Agent Platform Workbench locations
 
@@ -563,7 +545,7 @@ Region
 Location
 Zones
 
-asia-east1 *
+asia-east11
 
 Changhua County, Taiwan, Asia Pacific
 
@@ -619,7 +601,7 @@ asia-southeast1-a
 asia-southeast1-b
 asia-southeast1-c
 
-asia-southeast2 *
+asia-southeast21
 
 Jakarta, Indonesia, Asia Pacific
 
@@ -635,7 +617,7 @@ australia-southeast1-a
 australia-southeast1-b
 australia-southeast1-c
 
-europe-central2 *
+europe-central21
 
 Low CO2
 
@@ -655,7 +637,7 @@ europe-west1-b
 europe-west1-c
 europe-west1-d
 
-europe-west2 *
+europe-west21
 
 Low CO2
 
@@ -665,7 +647,7 @@ europe-west2-a
 europe-west2-b
 europe-west2-c
 
-europe-west3 *
+europe-west31
 
 Frankfurt, Germany, Europe
 
@@ -673,7 +655,7 @@ europe-west3-a
 europe-west3-b
 europe-west3-c
 
-europe-west4 †
+europe-west42
 
 Low CO2
 
@@ -683,7 +665,7 @@ europe-west4-a
 europe-west4-b
 europe-west4-c
 
-europe-west6 *
+europe-west61
 
 Low CO2
 
@@ -693,7 +675,7 @@ europe-west6-a
 europe-west6-b
 europe-west6-c
 
-europe-west12 *
+europe-west121
 
 Turin, Italy, Europe
 
@@ -701,7 +683,7 @@ europe-west12-a
 europe-west12-b
 europe-west12-c
 
-me-central1 *
+me-central11
 
 Doha, Qatar, Middle East
 
@@ -709,7 +691,7 @@ me-central1-a
 me-central1-b
 me-central1-c
 
-me-central2 *
+me-central21
 
 Dammam, Saudi Arabia, Middle East
 
@@ -717,7 +699,7 @@ me-central2-a
 me-central2-b
 me-central2-c
 
-me-west1 *
+me-west11
 
 Tel Aviv, Israel, Middle East
 
@@ -735,7 +717,7 @@ northamerica-northeast1-a
 northamerica-northeast1-b
 northamerica-northeast1-c
 
-northamerica-northeast2 *
+northamerica-northeast21
 
 Low CO2
 
@@ -765,7 +747,7 @@ us-central1-a
 us-central1-b
 us-central1-c
 
-us-east1 *
+us-east11
 
 Moncks Corner, South Carolina, North America
 
@@ -773,7 +755,7 @@ us-east1-b
 us-east1-c
 us-east1-d
 
-us-east4 *
+us-east41
 
 Ashburn, Virginia, North America
 
@@ -781,7 +763,7 @@ us-east4-a
 us-east4-b
 us-east4-c
 
-us-east5 *
+us-east51
 
 Columbus, Ohio, North America
 
@@ -789,7 +771,7 @@ us-east5-a
 us-east5-b
 us-east5-c
 
-us-south1 *
+us-south11
 
 Low CO2
 
@@ -809,7 +791,7 @@ us-west1-a
 us-west1-b
 us-west1-c
 
-us-west2 *
+us-west21
 
 Los Angeles, California, North America
 
@@ -817,7 +799,7 @@ us-west2-a
 us-west2-b
 us-west2-c
 
-us-west3 *
+us-west31
 
 Salt Lake City, Utah, North America
 
@@ -833,13 +815,13 @@ us-west4-a
 us-west4-b
 us-west4-c
 
-* Regions marked with asterisks don't support
+This region doesn't support
 running or
 scheduling notebooks by using the Agent Platform Workbench executor.
 
-† Regions marked with daggers don't support
-the ability to schedule a notebook run, but all other abilities of the
-Agent Platform Workbench executor are supported.
+This region doesn't support the ability to schedule a notebook run, but
+all other abilities of the Agent Platform Workbench
+executor are supported.
 
 Region considerations
 
@@ -896,7 +878,7 @@ Accelerators
 
 asia-east1
 Changhua County, Taiwan, Asia Pacific
-L4†, P100, T4, TPU v2*, V100, H100 Mega*
+L41, P100, T4, TPU v22, V100, H100 Mega2
 
 asia-east2
 Hong Kong, Asia Pacific
@@ -904,8 +886,8 @@ T4
 
 asia-northeast1
 Tokyo, Japan, Asia Pacific
-A100 40GB†, H100,
-H100 Mega, B200*, L4†, T4,
+A100 40GB1, H100,
+H100 Mega, B2002, L41, T4,
 TPU v6e
 
 asia-northeast3
@@ -934,36 +916,36 @@ H100 Mega, P4, T4
 
 europe-central2
 Warsaw, Poland, Europe
-T4
+T41
 
 europe-north1
 Hamina, Finland, Europe
-H100 Mega*
+H100 Mega2
 
 europe-west1
 St. Ghislain, Belgium, Europe
-H100†, H100 Mega, H200, L4†, P100, T4
+H1001, H100 Mega, H200, L41, P100, T4
 
 europe-west2
 London, England, Europe
-H100†, L4, T4
+H1001, L4, T4
 
 europe-west3
 Frankfurt, Germany, Europe
-H100, H100 Mega*, L4†, T4
+H100, H100 Mega2, L41, T4
 
 europe-west4
 Eemshaven, Netherlands, Europe
 A100 40GB, A100 80GB, H100,
-H100 Mega, H200, B200*, L4, P4, T4, V100, P100*,
+H100 Mega, H200, B2002, L4, P4, T4, V100, P1002,
 RTX PRO 6000,
-TPU v2*, TPU v2 Pod*,
-TPU v3*, TPU v3 Pod*,
-TPU v5e†, TPU v6e
+TPU v22, TPU v2 Pod2,
+TPU v32, TPU v3 Pod2,
+TPU v5e1, TPU v6e
 
 europe-west6
 Zurich, Switzerland, Europe
-L4†
+L41
 
 me-central2
 Dammam, Saudi Arabia, Middle East
@@ -971,7 +953,7 @@ L4
 
 me-west1
 Tel Aviv, Israel, Middle East
-A100 40GB, A100 80GB†, T4†
+A100 40GB, A100 80GB1, T41
 
 northamerica-northeast1
 Montréal, Québec, North America
@@ -987,31 +969,31 @@ T4
 
 southamerica-west1
 Osasco, São Paulo, Brazil, South America
-T4†,TPU v6e*
+T41,TPU v6e2
 
 us-central1
 Council Bluffs, Iowa, North America
 A100 40GB, A100 80GB, B200, H100,
 H100 Mega, GB200, H200, L4, P4, P100, T4, RTX PRO 6000,
-TPU v2*, TPU v2 Pod*, TPU v3*, TPU v5e*,
+TPU v22, TPU v2 Pod2, TPU v32, TPU v5e2,
 TPU v6e, TPU7x, V100
 
 us-east1
 Moncks Corner, South Carolina, North America
-A100 40GB*, B200*, L4, P100, T4, RTX PRO 6000, TPU v5e*,
-TPU v6e+, V100
+A100 40GB2, B2002, L4, P100, T4, RTX PRO 6000, TPU v5e2,
+TPU v6e3, V100
 
 us-east4
 Ashburn, Virginia, North America
-A100 80GB, H100, H100 Mega, H200, B200*, GB200*, L4, P4, T4, RTX PRO 6000
+A100 80GB, H100, H100 Mega, H200, B2002, GB2002, L4, P4, T4, RTX PRO 6000
 
 us-east5
 Columbus, Ohio, North America
-A100 80GB, H100, H100 Mega, H200*, TPU v6e
+A100 80GB, H100, H100 Mega, H2002, TPU v6e
 
 us-south1
 Dallas, Texas, North America
-TPU v5e†, TPU v6e*, B200*, H200
+TPU v5e1, TPU v6e2, B2002, H200
 
 us-west1
 The Dalles, Oregon, North America
@@ -1023,20 +1005,20 @@ P4, T4, B200
 
 us-west3
 Salt Lake City, Utah, North America
-A100 40GB, B200*
+A100 40GB, B2002
 
 us-west4
 Las Vegas, Nevada, North America
-A100 40GB*, H100, H100 Mega, L4†, T4, TPU v5e
+A100 40GB2, H100, H100 Mega, L41, T4, TPU v5e
 
-* The specified accelerator isn't available for
-serving batch or online inferences.
-
-+ The specified accelerator is available on an allowlist-only basis for
-serving batch or online inferences.
-
-† The specified accelerator isn't available for
+The specified accelerator isn't available for
 training.
+
+The specified accelerator isn't available for
+serving batch or online inferences.
+
+The specified accelerator is available on an allowlist-only basis for
+serving batch or online inferences.
 
 If your job uses multiple types of GPUs, they must all be available in a single
 zone in your region. For example, you can't run a job in
@@ -1114,7 +1096,7 @@ Supported locations for agents.
 Send feedback
 
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-10-30 UTC.
+Last updated 2026-12-01 UTC.
 
 Products and pricing
 

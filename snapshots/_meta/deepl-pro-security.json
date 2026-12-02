@@ -2,13 +2,13 @@
   "id": "deepl-pro-security",
   "url": "https://www.deepl.com/en/pro-data-security",
   "fetched_url": "https://www.deepl.com/en/pro-data-security",
-  "fetched_at": "2026-11-01T12:45:20.799Z",
+  "fetched_at": "2026-12-02T01:17:45.339Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "bb26d58700aeef47d73ff81a748866034b170e7c270e45532eab678f36f1b225",
-  "byte_length": 5931,
+  "sha256": "6c8b6cc5aa23e01da02518c895c1216b3ee51e50e820a88cd5dee2bffd585de0",
+  "byte_length": 5826,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:45:20.799Z",
+  "last_ok_at": "2026-12-02T01:17:45.339Z",
   "attempt": "bot"
 }

@@ -2,13 +2,13 @@
   "id": "cohere-enterprise-data",
   "url": "https://cohere.com/enterprise-data-commitments",
   "fetched_url": "https://cohere.com/enterprise-data-commitments",
-  "fetched_at": "2026-11-01T12:45:14.320Z",
+  "fetched_at": "2026-12-02T01:17:37.926Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "f88caff583bca02e55f0168e485c81366b1e3173258767422feeab33a646d00d",
-  "byte_length": 16812,
+  "sha256": "cdba554846640d47364d68b94bba66892e37f2665e7fb9fb525d5bbe106dd7c0",
+  "byte_length": 16714,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:45:14.320Z",
+  "last_ok_at": "2026-12-02T01:17:37.926Z",
   "attempt": "bot"
 }

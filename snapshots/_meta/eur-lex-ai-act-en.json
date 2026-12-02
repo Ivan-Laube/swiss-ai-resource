@@ -1,14 +1,14 @@
 {
   "id": "eur-lex-ai-act-en",
   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
-  "fetched_url": null,
-  "fetched_at": "2026-11-01T12:44:01.745Z",
-  "http_status": 202,
-  "content_type": null,
-  "sha256": null,
-  "byte_length": null,
-  "ok": false,
-  "error": "HTTP 202 Accepted after 3 attempts (tried 3 URLs; last: https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng/pdf)",
-  "consecutive_failures": 2,
-  "last_ok_at": "2026-07-17T09:43:14.983Z"
+  "fetched_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+  "fetched_at": "2026-12-02T01:17:14.770Z",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "sha256": "1e772c0453c6e9f54c20cd975740419d86b16143fc6a5187fbfb223ed75ef114",
+  "byte_length": 599094,
+  "ok": true,
+  "consecutive_failures": 0,
+  "last_ok_at": "2026-12-02T01:17:14.770Z",
+  "attempt": "bot"
 }

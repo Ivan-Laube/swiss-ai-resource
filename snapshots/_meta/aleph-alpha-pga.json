@@ -2,13 +2,13 @@
   "id": "aleph-alpha-pga",
   "url": "https://docs.aleph-alpha.com/verticals/pga.html",
   "fetched_url": "https://docs.aleph-alpha.com/verticals/pga.html",
-  "fetched_at": "2026-11-01T12:45:05.870Z",
+  "fetched_at": "2026-12-02T01:17:31.985Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "4b4e336e636009a658533f14cf165eb6c14cfc7ee03226e3337309467f90e76c",
-  "byte_length": 4864,
+  "sha256": "01d4c5a5d55632f19c536a0e01f093cc87f1fbc1f1e53d1ca0fa02bb4908d6c1",
+  "byte_length": 4879,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:45:05.870Z",
+  "last_ok_at": "2026-12-02T01:17:31.985Z",
   "attempt": "bot"
 }

@@ -2,13 +2,13 @@
   "id": "google-cloud-dpa",
   "url": "https://cloud.google.com/terms/data-processing-addendum",
   "fetched_url": "https://cloud.google.com/terms/data-processing-addendum",
-  "fetched_at": "2026-11-01T12:44:59.822Z",
+  "fetched_at": "2026-12-02T01:17:26.203Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "ca5a316bde4fee9f7af67b2bcfa2df0a2050d81386b4d4d642c79198fde6b185",
-  "byte_length": 144074,
+  "sha256": "65dc1783c19908e73d4906d3374835159b9f559e3cc23739f66a9cd9dc3d9633",
+  "byte_length": 144094,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-11-01T12:44:59.822Z",
+  "last_ok_at": "2026-12-02T01:17:26.203Z",
   "attempt": "bot"
 }

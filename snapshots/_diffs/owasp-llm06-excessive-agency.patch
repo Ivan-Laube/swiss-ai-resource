@@ -1,0 +1,54 @@
+Index: snapshots/owasp-llm06-excessive-agency.txt
+===================================================================
+--- snapshots/owasp-llm06-excessive-agency.txt
++++ snapshots/owasp-llm06-excessive-agency.txt
+@@ -1,6 +1,6 @@
+ Skip to content
+ 
+-Join us in Orlando, FL 10/11 – 10/15 @ InfoSec World 2026
++Join us in London, Black Hat Week on 12/9/2026 – Agentic AI Security Summit Europe 2026
+ 
+ |
+ 
+@@ -19,9 +19,14 @@
+ All
+ LLM TOP 10
+ 
++LLM Top 10 for 2026
+ LLM TOP 10 FOR 2025
+ LLM TOP 10 FOR 2023/24
+ 
++AGENTIC TOP 10
++
++AGENTIC TOP 10 2026
++
+ CHEAT SHEETS
+ WHITEPAPERS
+ TOOLS
+@@ -250,6 +255,8 @@
+ 
+ Volunteer Jobs
+ 
++PRIVACY
++
+ Overview
+ 
+ LLM Top 10
+@@ -260,6 +267,8 @@
+ 
+ Glossary
+ 
++NEWSLETTER
++
+ Roadmaps
+ 
+ Resources
+@@ -270,6 +279,8 @@
+ 
+ Contribute
+ 
++CONTACT
++
+ Newsroom
+ 
+ Events
