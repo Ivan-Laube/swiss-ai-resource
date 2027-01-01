@@ -1,7 +1,7 @@
 ---
 title: "LPD e IA: nozioni di base per le aziende svizzere"
 description: "Cosa significa la legge sulla protezione dei dati per l'impiego dell'IA: trasparenza, decisioni individuali automatizzate, valutazione d'impatto sulla protezione dei dati, competenze e multe."
-last_verified: "2026-10-01"
+last_verified: "2027-01-01"
 volatility: "moderate"
 translation_status: "draft"
 category: "datenschutz"

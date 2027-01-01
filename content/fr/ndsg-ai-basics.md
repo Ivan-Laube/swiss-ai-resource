@@ -1,7 +1,7 @@
 ---
 title: "nLPD et IA : bases pour les entreprises suisses"
 description: "Ce que la loi sur la protection des données signifie pour l'utilisation de l'IA : transparence, décisions individuelles automatisées, analyse d'impact relative à la protection des données personnelles, responsabilités et amendes."
-last_verified: "2026-10-01"
+last_verified: "2027-01-01"
 volatility: "moderate"
 translation_status: "draft"
 category: "datenschutz"

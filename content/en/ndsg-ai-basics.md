@@ -1,7 +1,7 @@
 ---
 title: "nDSG and AI: Basics for Swiss Companies"
 description: "What the Data Protection Act means for the use of AI: transparency, automated individual decisions, data protection impact assessments, responsibilities, and fines."
-last_verified: "2026-10-01"
+last_verified: "2027-01-01"
 volatility: "moderate"
 translation_status: "draft"
 category: "datenschutz"

@@ -1,7 +1,7 @@
 ---
 title: "nDSG und KI: Grundlagen für Schweizer Unternehmen"
 description: "Was das Datenschutzgesetz für den Einsatz von KI bedeutet: Transparenz, automatisierte Einzelentscheide, Datenschutz-Folgenabschätzung, Zuständigkeiten und Bussen."
-last_verified: "2026-10-01"
+last_verified: "2027-01-01"
 volatility: "moderate"
 translation_status: "canonical"
 category: "datenschutz"
