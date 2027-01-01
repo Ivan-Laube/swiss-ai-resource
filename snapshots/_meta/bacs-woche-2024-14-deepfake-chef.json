@@ -2,13 +2,13 @@
   "id": "bacs-woche-2024-14-deepfake-chef",
   "url": "https://www.bacs.admin.ch/de/24w14-de",
   "fetched_url": "https://www.bacs.admin.ch/de/24w14-de",
-  "fetched_at": "2026-12-02T01:17:47.599Z",
+  "fetched_at": "2027-01-01T14:34:42.838Z",
   "http_status": 200,
   "content_type": "text/html;charset=utf-8",
   "sha256": "b6ad6777685d51b7eff7eba7fabebd81b431c3a8ff9d3491099bafef8eeee0ec",
   "byte_length": 5867,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:47.599Z",
+  "last_ok_at": "2027-01-01T14:34:42.838Z",
   "attempt": "bot"
 }

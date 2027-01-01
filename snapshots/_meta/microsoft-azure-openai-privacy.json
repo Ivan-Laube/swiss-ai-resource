@@ -2,13 +2,13 @@
   "id": "microsoft-azure-openai-privacy",
   "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy",
   "fetched_url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy",
-  "fetched_at": "2026-12-02T01:17:28.878Z",
+  "fetched_at": "2027-01-01T14:34:20.452Z",
   "http_status": 200,
   "content_type": "text/html",
-  "sha256": "4609c66b07c9d9dc99b5411532b4ed0b15f53f3a439cc67f82e76f3828ae2342",
-  "byte_length": 20533,
+  "sha256": "e15f9a79bf3cbe738191d2525324ad93291cc45ae034d37aff4920f62bd6deed",
+  "byte_length": 21068,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:28.878Z",
+  "last_ok_at": "2027-01-01T14:34:20.452Z",
   "attempt": "bot"
 }

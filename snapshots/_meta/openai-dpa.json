@@ -2,13 +2,13 @@
   "id": "openai-dpa",
   "url": "https://openai.com/policies/data-processing-addendum/",
   "fetched_url": "https://openai.com/policies/data-processing-addendum/",
-  "fetched_at": "2026-12-02T01:17:24.291Z",
+  "fetched_at": "2027-01-01T14:34:14.395Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "05aca212986f2d7a9f520425af905727670b52a44cf02a5c1fa207982d0abd2e",
-  "byte_length": 20270,
+  "sha256": "6b981763a154a57abe14cf0c963bc9c1fdca02c921921b0c12c4172036990745",
+  "byte_length": 22049,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:24.291Z",
+  "last_ok_at": "2027-01-01T14:34:14.395Z",
   "attempt": "bot"
 }

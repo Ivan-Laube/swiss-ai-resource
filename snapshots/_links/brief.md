@@ -1,4 +1,4 @@
-# Broken links (2026-12)
+# Broken links (2027-01)
 
 Automated T21 dead-link check from the monthly source job.
 Fix or replace unreachable citation URLs on published surfaces.

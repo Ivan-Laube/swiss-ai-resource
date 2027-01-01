@@ -2,13 +2,13 @@
   "id": "openai-business-data",
   "url": "https://openai.com/business-data/",
   "fetched_url": "https://openai.com/business-data/",
-  "fetched_at": "2026-12-02T01:17:23.791Z",
+  "fetched_at": "2027-01-01T14:34:13.778Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "372954523b090fd88d0ca9fc77fbda941ec6c6a3afa347dbd5546a1b59aba6fd",
-  "byte_length": 8767,
+  "sha256": "281daad55d357f1fe06c51368826f9fa0c858b6a5344316958cfc6c85b7aa598",
+  "byte_length": 9720,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:23.791Z",
+  "last_ok_at": "2027-01-01T14:34:13.778Z",
   "attempt": "bot"
 }

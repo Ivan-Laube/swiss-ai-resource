@@ -2,319 +2,45 @@ Index: snapshots/microsoft-dpa.txt
 ===================================================================
 --- snapshots/microsoft-dpa.txt
 +++ snapshots/microsoft-dpa.txt
-@@ -121,7 +121,7 @@
- Microsoft Products and Services Data Protection Addendum (DPA)
- When you subscribe to a Product under the terms of the Product Terms site, the data processing and security terms are defined in Microsoft Online Services Data Protection Addendum (DPA). The DPA is an addendum to the Product Terms site (and formerly OST). The current and archived editions of the DPA are available for download.
+@@ -33,7 +33,7 @@
+ Software development companies
+ Microsoft solution providers
+ Services Provider License Agreement (SPLA)
+-Microsoft Partner Network
++Microsoft AI Cloud Partner Program
  
--Download the most recent version (English) (May 2026):
-+Download the most recent version (English) (November 2026):
+ Find a Microsoft partner
+ For SMBs
+@@ -46,7 +46,7 @@
+ 
+ Tools and resources
+ Product fulfillment
+-Volume Licensing Service Center (VLSC)
++Microsoft 365 admin center
+ VLSC training and resources
+ Business Center (for MPSA customers)
+ Business Center training and resources
+@@ -57,7 +57,7 @@
+ Resources
+ 
+ Contact a Volume Licensing Activation Center
+-Access the Volume Licensing Service Center
++Microsoft 365 admin center
+ Find training and resources for the VLSC
+ Contact Support for the Volume Licensing Service Center
+ 
+@@ -475,6 +475,14 @@
+ 
  Microsoft Product and Services Data Protection Addendum (WW)
- Download
- 
-@@ -195,6 +195,286 @@
- 
- Microsoft Product and Services Data Protection Addendum (WW)
  
 +November
 +01
 +2026
 +
-+Portuguese (Portugal)
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Romanian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Russian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Serbian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Slovak
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Slovenian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Dutch
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+English
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Estonian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Finnish
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+French (Europe)
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+German
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Greek
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Hungarian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Indonesian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Italian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Japanese
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Bulgarian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Catalan
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Chinese (Simplified)
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Chinese (Traditional)
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Croatian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Czech
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Danish
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Spanish (International)
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Swedish
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Thai
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Turkish
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Ukranian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Korean
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Latvian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Lithuanian
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Norwegian (Bokmal)
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Polish
-+
-+Microsoft Product and Services Data Protection Addendum (WW)
-+
-+November
-+01
-+2026
-+
-+Portuguese (Brazil)
++Arabic
 +
 +Microsoft Product and Services Data Protection Addendum (WW)
 +
  May
  22
  2026
-@@ -3702,9 +3982,9 @@
- Welcome to the NEW Microsoft Licensing Resources and Documents site! This site has replaced MSVL and contains all the content formally hosted on MSVL. Please update your bookmark to https://aka.ms/licensingdocs.
- Close
- 
-+Surface Laptop Ultra
- Surface Pro
- Surface Laptop
--Surface Laptop Ultra
- Surface RTX Spark Dev Box
- Explore Copilot
- Explore Microsoft products
-@@ -3716,7 +3996,7 @@
- Returns
- Order tracking
- Certified Refurbished
--Microsoft Store Promise
-+Why buy from Microsoft Store
- Flexible Payments
- 
- Microsoft in education

@@ -2,13 +2,13 @@
   "id": "infomaniak-trust",
   "url": "https://www.infomaniak.com/en/trust-center",
   "fetched_url": "https://www.infomaniak.com/en/trust-center",
-  "fetched_at": "2026-12-02T01:17:34.658Z",
+  "fetched_at": "2027-01-01T14:34:28.062Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "239b457b3879b4446efc9536bcf8075a6ba1cdac4df87292e3121eb29dc065f9",
-  "byte_length": 12681,
+  "sha256": "cb662d2060c924c1735d092097a2de41d0ec3f6ca9533786cc448257277d45fc",
+  "byte_length": 12743,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:34.658Z",
+  "last_ok_at": "2027-01-01T14:34:28.062Z",
   "attempt": "bot"
 }

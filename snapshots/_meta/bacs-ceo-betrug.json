@@ -2,13 +2,13 @@
   "id": "bacs-ceo-betrug",
   "url": "https://www.bacs.admin.ch/de/ceo-betrug",
   "fetched_url": "https://www.bacs.admin.ch/de/ceo-betrug",
-  "fetched_at": "2026-12-02T01:17:46.126Z",
+  "fetched_at": "2027-01-01T14:34:40.378Z",
   "http_status": 200,
   "content_type": "text/html;charset=utf-8",
   "sha256": "9d708d5e992b0de38ca904a74733560ced8b7719d4376b19b880c6d21f642892",
   "byte_length": 3366,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:46.126Z",
+  "last_ok_at": "2027-01-01T14:34:40.378Z",
   "attempt": "bot"
 }

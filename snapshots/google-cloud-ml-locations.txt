@@ -1,22 +1,22 @@
-Skip to main content
+Zum Hauptinhalt springen
 
-Documentation
+Dokumentation
 
 close
 
-Get Started
+Jetzt starten
 
-Get Started with Google Cloud
+Erste Schritte mit Google Cloud
 
-Product List
+Produktliste
 
 Cloud Customer Care
 
-Featured Products
+Vorgestellte Produkte
 
 Agent Platform
 
-Apigee API Management
+API-Verwaltung mit Apigee
 
 BigQuery
 
@@ -36,41 +36,41 @@ Google Kubernetes Engine
 
 Looker
 
-Cross-product Tools
+Produktübergreifende Tools
 
-Access and resources management
+Zugriffs- und Ressourcenverwaltung
 
-Costs and usage management
+Kosten- und Nutzungsmanagement
 
-Infrastructure as code
+Infrastruktur als Code
 
-SDK, languages, frameworks, and tools
+SDK, Sprachen, Frameworks und Tools
 
-Technology Areas
+Technologiebereiche
 
-AI and ML
+KI und ML
 
-Application development
+Anwendungsentwicklung
 
-Application hosting
+Anwendungshosting
 
 Compute
 
-Data analytics and pipelines
+Datenanalyse und Pipelines
 
-Databases
+Datenbanken
 
-Distributed, hybrid, and multicloud
+Verteilt, Hybrid und Multi-Cloud
 
-Industry solutions
+Branchenlösungen
 
 Migration
 
-Networking
+Netzwerk
 
-Observability and monitoring
+Beobachtbarkeit und Monitoring
 
-Security
+Sicherheit
 
 Storage
 
@@ -102,119 +102,119 @@ Português – Brasil
 
 한국어
 
-Sign in
+Anmelden
 
-Gemini Enterprise Agent Platform
+Gemini platform
 
-Start free
+Jetzt kostenlos testen
 
-Overview
+Übersicht
 
 Studio
 
-Agents
+Agenten
 
-Models
+Modelle
 
 Notebooks
 
-API reference
+API-Referenz
 
-Pricing
+Preise
 
 Agent Platform
 
-Generative AI
+Generative KI
 
-Engineering Blog
+Entwicklerblog
 
-Documentation
+Dokumentation
 
-More
+Mehr
 
-Overview
+Übersicht
 
 Studio
 
-Agents
+Agenten
 
-Models
+Modelle
 
 Notebooks
 
-API reference
+API-Referenz
 
-Pricing
+Preise
 
-More
+Mehr
 
-Engineering Blog
+Entwicklerblog
 
 Console
 
-Home
+Übersicht
 
-Platform overview
+Plattformübersicht
 
-Agent Platform documentation
+Dokumentation
 
 Studio
 
-Agents
+Agenten
 
-Models
+Modelle
 
 Notebooks
 
-API reference
+API-Referenz
 
-Resources
+Ressourcen
 
-All resources
+Alle Ressourcen
 
-Glossary
+Glossar
 
-Billing questions
+Fragen zur Abrechnung
 
-Agent Gateway regulatory compliance
+Einhaltung regulatorischer Anforderungen für KI-Agenten-Gateways
 
-Agent-related support and resources
-Quotas and system limitsSupported locationsGet help for agents
+Support und Ressourcen für Agenten
+Kontingente und SystemlimitsUnterstützte StandorteHilfe zu KI-Agenten erhalten
 
-Model-related support and resources
-Data residencyDeployment and endpoint locationsSupported capabilitiesThroughput quotaFrequently asked questions
+Modellbezogener Support und Ressourcen
+DatenstandortBereitstellungs- und EndpunktstandorteUnterstützte FunktionenDurchsatzkontingentHäufig gestellte Fragen
 
-Machine learning services
-LocationsQuotasTroubleshooting
+Dienste für das maschinelle Lernen
+StandorteKontingenteFehlerbehebung
 
-Support policy
-Shared responsibilityFramework support policySupported frameworksSecurity bulletinsService level agreementSecurity controls
+Supportrichtlinie
+Geteilte VerantwortungFramework-SupportrichtlinieUnterstützte FrameworksSicherheitsbulletinsService Level AgreementSicherheitskontrollen
 
 AI Agent Ecosystem Program
-OverviewPartners
+ÜbersichtPartner
 
-Agent Platform and zero data retention
+Agent Platform und keine Datenaufbewahrung
 
-Release notes
+Versionshinweise
 
-Name changes from Vertex AI
+Namensänderungen
 
-Pricing
-Agent PlatformGenerative AI
+Preise
+Agent PlatformGenerative KI
 
-Get Started
+Jetzt starten
 
-Get Started with Google Cloud
+Erste Schritte mit Google Cloud
 
-Product List
+Produktliste
 
 Cloud Customer Care
 
-Featured Products
+Vorgestellte Produkte
 
 Agent Platform
 
-Apigee API Management
+API-Verwaltung mit Apigee
 
 BigQuery
 
@@ -234,47 +234,49 @@ Google Kubernetes Engine
 
 Looker
 
-Cross-product Tools
+Produktübergreifende Tools
 
-Access and resources management
+Zugriffs- und Ressourcenverwaltung
 
-Costs and usage management
+Kosten- und Nutzungsmanagement
 
-Infrastructure as code
+Infrastruktur als Code
 
-SDK, languages, frameworks, and tools
+SDK, Sprachen, Frameworks und Tools
 
-Technology Areas
+Technologiebereiche
 
-AI and ML
+KI und ML
 
-Application development
+Anwendungsentwicklung
 
-Application hosting
+Anwendungshosting
 
 Compute
 
-Data analytics and pipelines
+Datenanalyse und Pipelines
 
-Databases
+Datenbanken
 
-Distributed, hybrid, and multicloud
+Verteilt, Hybrid und Multi-Cloud
 
-Industry solutions
+Branchenlösungen
 
 Migration
 
-Networking
+Netzwerk
 
-Observability and monitoring
+Beobachtbarkeit und Monitoring
 
-Security
+Sicherheit
 
 Storage
 
 Agent Platform
 
-Generative AI
+Generative KI
+
+Google verwendet KI-Technologie, um Inhalte in Ihre bevorzugte Sprache zu übersetzen. KI-Übersetzungen können Fehler enthalten.
 
 Home
 
@@ -282,272 +284,240 @@ Documentation
 
 AI and ML
 
-Gemini Enterprise Agent Platform
+Gemini platform
 
-Send feedback
+Feedback geben
 
-Locations for machine learning services
+Standorte für Dienste für maschinelles Lernen
 
-Stay organized with collections
+Mit Sammlungen den Überblick behalten
 
-Save and categorize content based on your preferences.
+Sie können Inhalte basierend auf Ihren Einstellungen speichern und kategorisieren.
 
-Support for Gemini Enterprise Agent Platform machine learning features varies by region.
-This page lists the availability of specific features across different
-regions. Google stores and
-processes your data only in the region that you specify for all features
-of Agent Platform except for any feature in
-experimental or preview launch status.
+Die Unterstützung für die Funktionen für maschinelles Lernen der Gemini-Plattform variiert je nach Region.
+Auf dieser Seite finden Sie die Verfügbarkeit bestimmter Funktionen in verschiedenen Regionen. Google speichert und verarbeitet Ihre Daten nur in der Region, die Sie für alle Features von Gemini angeben, mit Ausnahme von Features im experimentellen oder Vorschau-Status.
 
-To see where Google and partner models and generative AI features are
-supported, see
-Deployments and endpoints.
+Informationen dazu, wo Google- und Partnermodelle sowie generative KI-Funktionen unterstützt werden, finden Sie unter Bereitstellungen und Endpunkte.
 
-To see supported locations for agents, see
-Supported locations.
+Eine Liste der unterstützten Standorte für Agenten finden Sie unter Unterstützte Standorte.
 
-Choosing your location
+Standort auswählen
 
-You can choose any supported location when you create a dataset,
-train a custom-trained model that doesn't use a managed
-dataset, or when you import an existing model. You should
-typically use the region closest to your physical location or the physical
-location of your intended users, but check that the Agent Platform
-feature you want to use is supported in your region.
-Agent Platform doesn't support a global location.
+Sie können einen beliebigen unterstützten Standort auswählen, wenn Sie ein Dataset erstellen, ein benutzerdefiniertes Modell trainieren, das kein verwaltetes Dataset verwendet, oder wenn Sie ein vorhandenes Modell importieren. Sie sollten in der Regel die Region verwenden, die Ihrem Standort (oder dem Standort Ihrer Nutzer) am nächsten ist. Achten Sie jedoch darauf, dass die zu verwendende Gemini-Funktion in Ihrer Region unterstützt wird.
+Gemini unterstützt keinen globalen Standort.
 
-For operations other than creating a dataset or importing a model, you must use
-the location of the resources you are operating on. For example, when you create
-a training pipeline that uses a managed dataset, you must use the region
-where the dataset is located.
+Für andere Vorgänge als das Erstellen eines Datasets oder das Importieren eines Modells müssen Sie den Speicherort der Ressourcen verwenden, mit denen Sie arbeiten. Wenn Sie beispielsweise eine Trainingspipeline erstellen, die ein verwaltetes Dataset verwendet, müssen Sie die Region verwenden, in der sich das Dataset befindet.
 
-Specifying the location using Google Cloud console
+Standort mit der Google Cloud Console angeben
 
-When you use Google Cloud console, you specify the location by using the
-location drop-down menu:
+Wenn Sie die Google Cloud Console verwenden, geben Sie den Speicherort mit dem Drop-down-Menü für den Standort an:
 
-Specifying the location using the Agent Platform API
+Standort mit der Gemini Platform API angeben
 
-You specify the location for a Agent Platform API request by using the
-appropriate locational endpoint.
+Sie geben den Standort für eine Gemini Platform API-Anfrage an, indem Sie den entsprechenden Standortendpunkt verwenden.
 
-For example, to make a request in the europe-west4 region, use
-the following endpoint:
+Um beispielsweise eine Anfrage in der Region europe-west4 zu stellen, verwenden Sie den folgenden Endpunkt:
 
 https://europe-west4-aiplatform.googleapis.com
 
-To make a request in the us-central1 region, use the following
-endpoint:
+Verwenden Sie den folgenden Endpunkt, um eine Anfrage in der Region us-central1 zu stellen:
 
 https://us-central1-aiplatform.googleapis.com
 
-When you specify a resource, you use the name of the resource's region as the
-location. For example, a dataset in the us-central1 region would be specified
-using the following path:
+Wenn Sie eine Ressource angeben, verwenden Sie den Namen der Region der Ressource als Standort. Zum Beispiel wird ein Dataset in der Region us-central1 mit folgendem Pfad angegeben:
 
 projects/PROJECT/locations/us-central1/datasets/DATASET_ID
 
-See the
-list of supported service endpoints.
+Liste der unterstützten Dienstendpunkte
 
-Available locations for machine learning services
+Verfügbare Standorte für Dienste für maschinelles Lernen
 
-Agent Platform machine learning services are available in the
-following regions:
+Gemini-Dienste für maschinelles Lernen sind in den folgenden Regionen verfügbar:
 
-United States
+USA
 Columbus, Ohio (us-east5)
 Dallas, Texas (us-south1)
 Iowa (us-central1)
 Las Vegas, Nevada (us-west4)
-Los Angeles, California (us-west2)
+Los Angeles, Kalifornien (us-west2)
 Moncks Corner, South Carolina (us-east1)
-Northern Virginia (us-east4)
+Virginia (us-east4)
 Oregon (us-west1)
 Salt Lake City, Utah (us-west3)
 
-Canada
-Montréal (northamerica-northeast1)
+Kanada
+Montreal (northamerica-northeast1)
 Toronto (northamerica-northeast2)
 
-South America
+Südamerika
 Santiago, Chile (southamerica-west1)
-São Paulo, Brazil (southamerica-east1)
+São Paulo, Brasilien (southamerica-east1)
 
-Africa
-Johannesburg, South Africa (africa-south1)
+Afrika
+Johannesburg, Südafrika (africa-south1)
 
-Europe
-Belgium (europe-west1)
-Finland (europe-north1)
-Frankfurt, Germany (europe-west3)
-London, United Kingdom (europe-west2)
-Madrid, Spain (europe-southwest1)
-Milan, Italy (europe-west8)
-Netherlands (europe-west4)
-Paris, France (europe-west9)
-Turin, Italy (europe-west12)
-Warsaw, Poland (europe-central2)
-Zürich, Switzerland (europe-west6)
+Europa
+Belgien (europe-west1)
+Finnland (europe-north1)
+Frankfurt, Deutschland (europe-west3)
+London, Vereinigtes Königreich (europe-west2)
+Madrid, Spanien (europe-southwest1)
+Mailand, Italien (europe-west8)
+Niederlande (europe-west4)
+Paris, Frankreich (europe-west9)
+Turin, Italien (europe-west12)
+Warschau, Polen (europe-central2)
+Zürich, Schweiz (europe-west6)
 
-Asia Pacific
-Hong Kong, China (asia-east2)
-Jakarta, Indonesia (asia-southeast2)
-Melbourne, Australia (australia-southeast2)
-Mumbai, India (asia-south1)
-Delhi, India (asia-south2)
+Asiatisch-pazifischer Raum
+Hongkong, China (asia-east2)
+Jakarta, Indonesien (asia-southeast2)
+Melbourne, Australien (australia-southeast2)
+Mumbai, Indien (asia-south1)
+Delhi, Indien (asia-south2)
 Osaka, Japan (asia-northeast2)
 Seoul, Korea (asia-northeast3)
-Singapore (asia-southeast1)
-Sydney, Australia (australia-southeast1)
+Singapur (asia-southeast1)
+Sydney, Australien (australia-southeast1)
 Taiwan (asia-east1)
-Tokyo, Japan (asia-northeast1)
+Tokio, Japan (asia-northeast1)
 
-Middle East
-Dammam, Saudi Arabia (me-central2)
-Doha, Qatar (me-central1)
+Naher Osten
+Dammam, Saudi-Arabien (me-central2)
+Doha, Katar (me-central1)
 Tel Aviv (me-west1)
 
-Google Cloud also provides
-additional regions for products
-other than Agent Platform.
+Google Cloud bietet auch zusätzliche Regionen für andere Produkte als Gemini.
 
-Feature availability
+Verfügbarkeit von Funktionen
 
-Some Agent Platform features aren't available in all regions.
-The following table lists the features that are available in each region.
+Einige Gemini-Funktionen sind nicht in allen Regionen verfügbar.
+In der folgenden Tabelle sind die Features aufgeführt, die in den einzelnen Regionen verfügbar sind.
 
-Locations for some Agent Platform components are listed
-separately. See the following:
+Die Standorte für einige Gemini-Komponenten sind separat aufgeführt. Weitere Informationen finden Sie hier:
 
-Colab Enterprise
-locations
+Colab Enterprise-Standorte
 
-Agent Platform Workbench
-locations
+Workbench-Standorte
 
-The following sortable table lets you select different options to see where
-Agent Platform features are available.
-For example, to see a list of regions
-where Feature Store on Gemini Enterprise Agent Platform is available in Europe,
-you can select Europe from the Select a location
-drop-down menu, and Agent Platform Feature Store
-from the Select a feature drop-down menu.
+In der folgenden sortierbaren Tabelle können Sie verschiedene Optionen auswählen, um zu sehen, wo Gemini-Funktionen verfügbar sind.
+Wenn Sie beispielsweise eine Liste der Regionen sehen möchten, in denen Feature Store in Europa verfügbar ist, können Sie Europa aus dem Drop-down-Menü Standort auswählen und Feature Store aus dem Drop-down-Menü Feature auswählen wählen.
 
-Africa
-Asia Pacific
-Europe
-Middle East
-North America
-South America
+Afrika
 
-Agent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for image dataAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+Asiatisch-pazifischer Raum
 
-Clear all
+Europa
+Naher Osten
+Nordamerika
+% Südamerika
+
+Agent RuntimeAutoML für BilddatenAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistrySuchfunktion auf Basis einer neuronalen ArchitekturPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
+
+Alle löschen
 
 Region
-Location
+Standort
 Features
 
-asia-east1Changhua County, Taiwan, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+asia-east1Bezirk Changhua, Taiwan, asiatisch-pazifischer RaumAgent RuntimeAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistrySuchfunktion auf Basis einer neuronalen ArchitekturPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-africa-south1Johannesburg, South Africa, AfricaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryRay on Agent PlatformVertex AI TensorBoardVertex Explainable AI
+africa-south1Johannesburg, Südafrika, AfrikaBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVertex AI TensorBoardVertex Explainable AI
 
-asia-east2Hong Kong, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+asia-east2Hongkong, asiatisch-pazifischer RaumAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-asia-northeast1Tokyo, Japan, Asia PacificAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+asia-northeast1Tokio, Japan, asiatisch-pazifischer RaumAgent RuntimeAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-asia-northeast2Osaka, Japan, Asia PacificAgent Platform Feature Store1Agent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoard
+asia-northeast2Osaka, Japan, asiatisch-pazifischer RaumAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature Store1Gemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiVektorsucheVertex AI TensorBoard
 
-asia-northeast3Seoul, South Korea, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+asia-northeast3Seoul, Südkorea, asiatisch-pazifischer RaumAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-asia-south1Mumbai, India, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+asia-south1Mumbai, Indien, Asiatisch-pazifischer RaumAgent RuntimeAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-asia-southeast1Jurong West, Singapore, Asia PacificAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+asia-southeast1Jurong West, Singapur, Asiatisch-pazifischer RaumAgent RuntimeAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistrySuchfunktion auf Basis einer neuronalen ArchitekturPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-asia-southeast2Jakarta, Indonesia, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+asia-southeast2Jakarta, Indonesien, asiatisch-pazifischer RaumAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-australia-southeast1Sydney, Australia, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+australia-southeast1Sydney, Australien, asiatisch-pazifischer RaumAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-australia-southeast2Melbourne, Australia, Asia PacificAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoard
+australia-southeast2Melbourne, Australien, asiatisch-pazifischer RaumAgent RuntimeAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiVektorsucheVertex AI TensorBoard
 
-europe-central2Low CO2Warsaw, Poland, EuropeAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+europe-central2Niedriger CO2-WertWarschau, Polen, EuropaAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-europe-north1Low CO2Hamina, Finland, EuropeAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoard
+europe-north1Niedriger CO2-WertHamina, Finnland, EuropaAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiVektorsucheVertex AI TensorBoard
 
-europe-southwest1Low CO2Madrid, Spain, EuropeAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoardVertex Explainable AI
+europe-southwest1Niedriger2-WertMadrid, Spanien, EuropaAgent RuntimeAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-europe-west1Low CO2St. Ghislain, Belgium, EuropeAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+europe-west1Niedriger CO2-WertSt. Ghislain, Belgien, EuropaAgent RuntimeAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistrySuchfunktion auf Basis einer neuronalen ArchitekturPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-europe-west2Low CO2London, England, EuropeAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+europe-west2Niedriger CO2-WertLondon, England, EuropaAgent RuntimeAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-europe-west3Frankfurt, Germany, EuropeAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+europe-west3Frankfurt, Deutschland, EuropaAgent RuntimeAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-europe-west4Low CO2Eemshaven, Netherlands, EuropeAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for image dataAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+europe-west4Niedriger CO2-WertEemshaven, Niederlande, EuropaAgent RuntimeAutoML für BilddatenAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistrySuchfunktion auf Basis einer neuronalen ArchitekturPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-europe-west6Low CO2Zürich, Switzerland, EuropeAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+europe-west6Niedriger CO2-WertZürich, Schweiz, EuropaAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-europe-west8Low CO2Milan, Italy, EuropeAgent Platform Feature Store1Agent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoard
+europe-west8Niedriger CO2-WertMailand, Italien, EuropaAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature Store1Gemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiVektorsucheVertex AI TensorBoard
 
-europe-west9Low CO2Paris, France, EuropeAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryVector SearchVertex AI TensorBoardVertex Explainable AI
+europe-west9Niedriger CO2-WertParis, Frankreich, EuropaAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-europe-west12Low CO2Turin, Italy, EuropeAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryRay on Agent PlatformVertex AI TensorBoardVertex Explainable AI
+europe-west12Niedriger CO2-WertTurin, Italien, EuropaAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVertex AI TensorBoardVertex Explainable AI
 
-me-central1Doha, Qatar, Middle EastAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+me-central1Doha, Katar, Naher OstenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-me-central2Dammam, Saudi Arabia, Middle EastAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+me-central2Dammam, Saudi-Arabien, Naher OstenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-me-west1Tel Aviv, Israel, Middle EastAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+me-west1Tel Aviv, Israel, Naher OstenAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-northamerica-northeast1Low CO2Montréal, Québec, North AmericaAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+northamerica-northeast1Niedriger CO2-WertMontreal, Québec, NordamerikaAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-northamerica-northeast2Low CO2Toronto, Ontario, North AmericaAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+northamerica-northeast2Niedriger CO2-WertToronto, Ontario, NordamerikaAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-southamerica-east1Low CO2Osasco, São Paulo, Brazil, South AmericaAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+southamerica-east1Niedriger CO2-WertOsasco, São Paulo, Brasilien, SüdamerikaAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-southamerica-west1Low CO2Santiago, Chile, South AmericaAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryVector SearchVertex AI TensorBoard
+southamerica-west1Niedriger CO2-WertSantiago, Chile, SüdamerikaAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiVektorsucheVertex AI TensorBoard
 
-us-central1Low CO2Council Bluffs, Iowa, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for image dataAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+us-central1Niedriger CO2-WertCouncil Bluffs, Iowa, NordamerikaAgent RuntimeAutoML für BilddatenAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistrySuchfunktion auf Basis einer neuronalen ArchitekturPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-us-east1Moncks Corner, South Carolina, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+us-east1Moncks Corner, South Carolina, NordamerikaAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistrySuchfunktion auf Basis einer neuronalen ArchitekturPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-us-east4Ashburn, Virginia, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+us-east4Ashburn, Virginia, NordamerikaAgent RuntimeAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistrySuchfunktion auf Basis einer neuronalen ArchitekturPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-us-east5Columbus, Ohio, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierCustom model batch inferenceCustom model online inferenceCustom model trainingModel RegistryRay on Agent PlatformVertex AI TensorBoardVertex Explainable AI
+us-east5Columbus, Ohio, NordamerikaBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataGemini Platform VizierModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVertex AI TensorBoardVertex Explainable AI
 
-us-south1Low CO2Dallas, Texas, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+us-south1Niedriger CO2-WertDallas, Texas, NordamerikaAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-us-west1Low CO2The Dalles, Oregon, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAgent RuntimeAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryNeural Architecture Search on Agent PlatformRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+us-west1Niedriger CO2-WertThe Dalles, Oregon, NordamerikaAgent RuntimeAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistrySuchfunktion auf Basis einer neuronalen ArchitekturPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-us-west2Los Angeles, California, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+us-west2Los Angeles, Kalifornien, NordamerikaAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-us-west3Salt Lake City, Utah, North AmericaAgent Platform Feature StoreAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataAutoML ForecastingCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+us-west3Salt Lake City, Utah, NordamerikaAutoML für tabellarische DatenAutoML-PrognosenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellFeature StoreGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-us-west4Las Vegas, Nevada, North AmericaAgent Platform ML MetadataAgent Platform PipelinesAgent Platform VizierAutoML for tabular dataCustom model batch inferenceCustom model online inferenceCustom model trainingGemini Enterprise Agent Platform ExperimentsModel MonitoringModel RegistryRay on Agent PlatformVector SearchVertex AI TensorBoardVertex Explainable AI
+us-west4Las Vegas, Nevada, NordamerikaAutoML für tabellarische DatenBatchinferenz mit benutzerdefinierten ModellenOnline-Inferenz mit benutzerdefiniertem ModellTraining von benutzerdefiniertem ModellGemini ML MetadataExperimente auf der Gemini-PlattformGemini Platform VizierModellmonitoringModel RegistryPipelines in GeminiRay auf der Gemini-PlattformVektorsucheVertex AI TensorBoardVertex Explainable AI
 
-The service is available through the Agent Platform API but not in the
-Google Cloud console.
+Der Dienst ist über die Gemini Platform API, aber nicht in der Google Cloud Console verfügbar.
 
-Agent Platform Workbench locations
+Workbench-Standorte
 
-Agent Platform Workbench instances are available in
-the following zones.
+Workbench-Instanzen sind in den folgenden Zonen verfügbar.
 
-Asia Pacific
-Europe
-Middle East
-North America
-South America
+Asiatisch-pazifischer Raum
 
-Clear all
+Europa
+Naher Osten
+Nordamerika
+% Südamerika
+
+Alle löschen
 
 Region
-Location
-Zones
+Standort
+Zonen
 
 asia-east11
 
-Changhua County, Taiwan, Asia Pacific
+Bezirk Changhua, Taiwan, asiatisch-pazifischer Raum
 
 asia-east1-a
 asia-east1-b
@@ -555,7 +525,7 @@ asia-east1-c
 
 asia-east2
 
-Hong Kong, Asia Pacific
+Hongkong, asiatisch-pazifischer Raum
 
 asia-east2-a
 asia-east2-b
@@ -563,7 +533,7 @@ asia-east2-c
 
 asia-northeast1
 
-Tokyo, Japan, Asia Pacific
+Tokio, Japan, asiatisch-pazifischer Raum
 
 asia-northeast1-a
 asia-northeast1-b
@@ -571,7 +541,7 @@ asia-northeast1-c
 
 asia-northeast3
 
-Seoul, South Korea, Asia Pacific
+Seoul, Südkorea, asiatisch-pazifischer Raum
 
 asia-northeast3-a
 asia-northeast3-b
@@ -579,7 +549,7 @@ asia-northeast3-c
 
 asia-south1
 
-Mumbai, India, Asia Pacific
+Mumbai, Indien, Asiatisch-pazifischer Raum
 
 asia-south1-a
 asia-south1-b
@@ -587,7 +557,7 @@ asia-south1-c
 
 asia-south2
 
-Delhi, India, Asia Pacific
+Delhi, Indien, asiatisch-pazifischer Raum
 
 asia-south2-a
 asia-south2-b
@@ -595,7 +565,7 @@ asia-south2-c
 
 asia-southeast1
 
-Jurong West, Singapore, Asia Pacific
+Jurong West, Singapur, Asiatisch-pazifischer Raum
 
 asia-southeast1-a
 asia-southeast1-b
@@ -603,7 +573,7 @@ asia-southeast1-c
 
 asia-southeast21
 
-Jakarta, Indonesia, Asia Pacific
+Jakarta, Indonesien, asiatisch-pazifischer Raum
 
 asia-southeast2-a
 asia-southeast2-b
@@ -611,7 +581,7 @@ asia-southeast2-c
 
 australia-southeast1
 
-Sydney, Australia, Asia Pacific
+Sydney, Australien, asiatisch-pazifischer Raum
 
 australia-southeast1-a
 australia-southeast1-b
@@ -619,9 +589,9 @@ australia-southeast1-c
 
 europe-central21
 
-Low CO2
+Niedriger CO2-Wert
 
-Warsaw, Poland, Europe
+Warschau, Polen, Europa
 
 europe-central2-a
 europe-central2-b
@@ -629,9 +599,9 @@ europe-central2-c
 
 europe-west1
 
-Low CO2
+Niedriger CO2-Wert
 
-St. Ghislain, Belgium, Europe
+St. Ghislain, Belgien, Europa
 
 europe-west1-b
 europe-west1-c
@@ -639,9 +609,9 @@ europe-west1-d
 
 europe-west21
 
-Low CO2
+Niedriger CO2-Wert
 
-London, England, Europe
+London, England, Europa
 
 europe-west2-a
 europe-west2-b
@@ -649,7 +619,7 @@ europe-west2-c
 
 europe-west31
 
-Frankfurt, Germany, Europe
+Frankfurt, Deutschland, Europa
 
 europe-west3-a
 europe-west3-b
@@ -657,9 +627,9 @@ europe-west3-c
 
 europe-west42
 
-Low CO2
+Niedriger CO2-Wert
 
-Eemshaven, Netherlands, Europe
+Eemshaven, Niederlande, Europa
 
 europe-west4-a
 europe-west4-b
@@ -667,9 +637,9 @@ europe-west4-c
 
 europe-west61
 
-Low CO2
+Niedriger CO2-Wert
 
-Zürich, Switzerland, Europe
+Zürich, Schweiz, Europa
 
 europe-west6-a
 europe-west6-b
@@ -677,7 +647,7 @@ europe-west6-c
 
 europe-west121
 
-Turin, Italy, Europe
+Turin, Italien, Europa
 
 europe-west12-a
 europe-west12-b
@@ -685,7 +655,7 @@ europe-west12-c
 
 me-central11
 
-Doha, Qatar, Middle East
+Doha, Katar, Naher Osten
 
 me-central1-a
 me-central1-b
@@ -693,7 +663,7 @@ me-central1-c
 
 me-central21
 
-Dammam, Saudi Arabia, Middle East
+Dammam, Saudi-Arabien, Naher Osten
 
 me-central2-a
 me-central2-b
@@ -701,7 +671,7 @@ me-central2-c
 
 me-west11
 
-Tel Aviv, Israel, Middle East
+Tel Aviv, Israel, Naher Osten
 
 me-west1-a
 me-west1-b
@@ -709,9 +679,9 @@ me-west1-c
 
 northamerica-northeast1
 
-Low CO2
+Niedriger CO2-Wert
 
-Montréal, Québec, North America
+Montreal, Québec, Nordamerika
 
 northamerica-northeast1-a
 northamerica-northeast1-b
@@ -719,9 +689,9 @@ northamerica-northeast1-c
 
 northamerica-northeast21
 
-Low CO2
+Niedriger CO2-Wert
 
-Toronto, Ontario, North America
+Toronto, Ontario, Nordamerika
 
 northamerica-northeast2-a
 northamerica-northeast2-b
@@ -729,9 +699,9 @@ northamerica-northeast2-c
 
 southamerica-east1
 
-Low CO2
+Niedriger CO2-Wert
 
-Osasco, São Paulo, Brazil, South America
+Osasco, São Paulo, Brasilien, Südamerika
 
 southamerica-east1-a
 southamerica-east1-b
@@ -739,9 +709,9 @@ southamerica-east1-c
 
 us-central1
 
-Low CO2
+Niedriger CO2-Wert
 
-Council Bluffs, Iowa, North America
+Council Bluffs, Iowa, Nordamerika
 
 us-central1-a
 us-central1-b
@@ -749,7 +719,7 @@ us-central1-c
 
 us-east11
 
-Moncks Corner, South Carolina, North America
+Moncks Corner, South Carolina, Nordamerika
 
 us-east1-b
 us-east1-c
@@ -757,7 +727,7 @@ us-east1-d
 
 us-east41
 
-Ashburn, Virginia, North America
+Ashburn, Virginia, Nordamerika
 
 us-east4-a
 us-east4-b
@@ -765,7 +735,7 @@ us-east4-c
 
 us-east51
 
-Columbus, Ohio, North America
+Columbus, Ohio, Nordamerika
 
 us-east5-a
 us-east5-b
@@ -773,9 +743,9 @@ us-east5-c
 
 us-south11
 
-Low CO2
+Niedriger CO2-Wert
 
-Dallas, Texas, North America
+Dallas, Texas, Nordamerika
 
 us-south1-a
 us-south1-b
@@ -783,9 +753,9 @@ us-south1-c
 
 us-west1
 
-Low CO2
+Niedriger CO2-Wert
 
-The Dalles, Oregon, North America
+The Dalles, Oregon, Nordamerika
 
 us-west1-a
 us-west1-b
@@ -793,7 +763,7 @@ us-west1-c
 
 us-west21
 
-Los Angeles, California, North America
+Los Angeles, Kalifornien, Nordamerika
 
 us-west2-a
 us-west2-b
@@ -801,7 +771,7 @@ us-west2-c
 
 us-west31
 
-Salt Lake City, Utah, North America
+Salt Lake City, Utah, Nordamerika
 
 us-west3-a
 us-west3-b
@@ -809,48 +779,36 @@ us-west3-c
 
 us-west4
 
-Las Vegas, Nevada, North America
+Las Vegas, Nevada, Nordamerika
 
 us-west4-a
 us-west4-b
 us-west4-c
 
-This region doesn't support
-running or
-scheduling notebooks by using the Agent Platform Workbench executor.
+Diese Region unterstützt das Ausführen oder Planen von Notebooks mit dem Workbench-Executor nicht.
 
-This region doesn't support the ability to schedule a notebook run, but
-all other abilities of the Agent Platform Workbench
-executor are supported.
+Diese Region unterstützt die Planung einer Notebook-Ausführung nicht. Alle anderen Funktionen des Workbench-Executors werden jedoch unterstützt.
 
-Region considerations
+Hinweise zu Regionen
 
-The following sections describe regional requirements and considerations for
-accelerators, machine types, and storage resources in Agent Platform.
+In den folgenden Abschnitten werden regionale Anforderungen und Überlegungen zu Beschleunigern, Maschinentypen und Speicherressourcen in Gemini beschrieben.
 
-Using accelerators
+Beschleuniger verwenden
 
-Accelerators are available on a region basis. The following table lists all
-the available accelerators for each region.
+Beschleuniger sind regional verfügbar. In der folgenden Tabelle sind alle verfügbaren Beschleuniger für jede Region aufgeführt:
 
-You can search either by location or GPU model, or a combination of
-both.
+Sie können nach Standort oder GPU-Modell oder einer Kombination aus beidem suchen.
 
-As a best practice, consider using only GPU accelerator types that are available
-in multiple zones. That way, if a zonal outage occurs, the accelerator's
-workload will try to fail over, capacity permitting.
+Als Best Practice empfiehlt es sich, nur GPU-Beschleunigertypen zu verwenden, die in mehreren Zonen verfügbar sind. Wenn ein Zonenausfall auftritt, wird die Arbeitslast des Beschleunigers dann versucht, ein Failover durchzuführen, sofern die Kapazität dies zulässt.
 
-Caution:
-NVIDIA P100 GPUs reach end of support on September 15, 2026. For more information,
-see NVIDIA P100 end of support.
+Asiatisch-pazifischer Raum
 
-Asia Pacific
-Europe
-North America
-South America
+Europa
+Nordamerika
+% Südamerika
 
-A100 40GB
-A100 80GB
+A100 40GB
+A100 80GB
 B200
 GB200
 RTX PRO 6000
@@ -859,290 +817,257 @@ H100 Mega
 H200
 L4
 P4
-P100
 T4
 TPU v2
-TPU v2 Pod
+TPU v2-Pod
 TPU v3
-TPU v3 Pod
+TPU v3-Pod
 TPU v5e
 TPU v6e
 TPU7x
 V100
 
-Clear all
+Alle löschen
 
 Region
-Location
-Accelerators
+Standort
+Beschleuniger
 
 asia-east1
-Changhua County, Taiwan, Asia Pacific
-L41, P100, T4, TPU v22, V100, H100 Mega2
+Bezirk Changhua, Taiwan, asiatisch-pazifischer Raum
+L41, T4, TPU v22, V100, H100 Mega2
 
 asia-east2
-Hong Kong, Asia Pacific
+Hongkong, asiatisch-pazifischer Raum
 T4
 
 asia-northeast1
-Tokyo, Japan, Asia Pacific
+Tokio, Japan, asiatisch-pazifischer Raum
 A100 40GB1, H100,
 H100 Mega, B2002, L41, T4,
 TPU v6e
 
 asia-northeast3
-Seoul, South Korea, Asia Pacific
+Seoul, Südkorea, asiatisch-pazifischer Raum
 A100 40GB, H100, L4, T4
 
 asia-south1
-Mumbai, India, Asia Pacific
+Mumbai, Indien, Asiatisch-pazifischer Raum
 H100, L4, T4, H200
 
 asia-south2
-Delhi, India, Asia Pacific
+Delhi, Indien, asiatisch-pazifischer Raum
 H200, RTX PRO 6000
 
 asia-southeast1
-Jurong West, Singapore, Asia Pacific
+Jurong West, Singapur, Asiatisch-pazifischer Raum
 A100 40GB, A100 80GB, B200, H100, H100 Mega, L4, P4, T4, RTX PRO 6000
 
 asia-southeast2
-Jakarta, Indonesia, Asia Pacific
+Jakarta, Indonesien, asiatisch-pazifischer Raum
 T4
 
 australia-southeast1
-Sydney, Australia, Asia Pacific
+Sydney, Australien, asiatisch-pazifischer Raum
 H100 Mega, P4, T4
 
 europe-central2
-Warsaw, Poland, Europe
+Warschau, Polen, Europa
 T41
 
 europe-north1
-Hamina, Finland, Europe
+Hamina, Finnland, Europa
 H100 Mega2
 
 europe-west1
-St. Ghislain, Belgium, Europe
-H1001, H100 Mega, H200, L41, P100, T4
+St. Ghislain, Belgien, Europa
+H1001, H100 Mega, H200, L41, T4
 
 europe-west2
-London, England, Europe
+London, England, Europa
 H1001, L4, T4
 
 europe-west3
-Frankfurt, Germany, Europe
+Frankfurt, Deutschland, Europa
 H100, H100 Mega2, L41, T4
 
 europe-west4
-Eemshaven, Netherlands, Europe
+Eemshaven, Niederlande, Europa
 A100 40GB, A100 80GB, H100,
-H100 Mega, H200, B2002, L4, P4, T4, V100, P1002,
+H100 Mega, H200, B2002, L4, P4, T4, V100,
 RTX PRO 6000,
 TPU v22, TPU v2 Pod2,
 TPU v32, TPU v3 Pod2,
 TPU v5e1, TPU v6e
 
 europe-west6
-Zurich, Switzerland, Europe
+Zürich, Schweiz, Europa
 L41
 
 me-central2
-Dammam, Saudi Arabia, Middle East
+Dammam, Saudi-Arabien, Naher Osten
 L4
 
 me-west1
-Tel Aviv, Israel, Middle East
+Tel Aviv, Israel, Naher Osten
 A100 40GB, A100 80GB1, T41
 
 northamerica-northeast1
-Montréal, Québec, North America
+Montreal, Québec, Nordamerika
 P4, T4
 
 northamerica-northeast2
-Toronto, Ontario, North America
+Toronto, Ontario, Nordamerika
 H100, L4
 
 southamerica-east1
-Osasco, São Paulo, Brazil, South America
+Osasco, São Paulo, Brasilien, Südamerika
 T4
 
 southamerica-west1
-Osasco, São Paulo, Brazil, South America
+Osasco, São Paulo, Brasilien, Südamerika
 T41,TPU v6e2
 
 us-central1
-Council Bluffs, Iowa, North America
+Council Bluffs, Iowa, Nordamerika
 A100 40GB, A100 80GB, B200, H100,
-H100 Mega, GB200, H200, L4, P4, P100, T4, RTX PRO 6000,
+H100 Mega, GB200, H200, L4, P4, T4, RTX PRO 6000,
 TPU v22, TPU v2 Pod2, TPU v32, TPU v5e2,
 TPU v6e, TPU7x, V100
 
 us-east1
-Moncks Corner, South Carolina, North America
-A100 40GB2, B2002, L4, P100, T4, RTX PRO 6000, TPU v5e2,
+Moncks Corner, South Carolina, Nordamerika
+A100 40GB2, B2002, L4, T4, RTX PRO 6000, TPU v5e2,
 TPU v6e3, V100
 
 us-east4
-Ashburn, Virginia, North America
+Ashburn, Virginia, Nordamerika
 A100 80GB, H100, H100 Mega, H200, B2002, GB2002, L4, P4, T4, RTX PRO 6000
 
 us-east5
-Columbus, Ohio, North America
+Columbus, Ohio, Nordamerika
 A100 80GB, H100, H100 Mega, H2002, TPU v6e
 
 us-south1
-Dallas, Texas, North America
+Dallas, Texas, Nordamerika
 TPU v5e1, TPU v6e2, B2002, H200
 
 us-west1
-The Dalles, Oregon, North America
-H100 Mega, H200, L4, P100, T4, H100, TPU v5e, V100
+The Dalles, Oregon, Nordamerika
+H100 Mega, H200, L4, T4, H100, TPU v5e, V100
 
 us-west2
-Los Angeles, California, North America
+Los Angeles, Kalifornien, Nordamerika
 P4, T4, B200
 
 us-west3
-Salt Lake City, Utah, North America
+Salt Lake City, Utah, Nordamerika
 A100 40GB, B2002
 
 us-west4
-Las Vegas, Nevada, North America
+Las Vegas, Nevada, Nordamerika
 A100 40GB2, H100, H100 Mega, L41, T4, TPU v5e
 
-The specified accelerator isn't available for
-training.
+Der angegebene Beschleuniger ist für das Training nicht verfügbar.
 
-The specified accelerator isn't available for
-serving batch or online inferences.
+Der angegebene Beschleuniger ist nicht für die Bereitstellung von Batch- oder Online-Inferenzen verfügbar.
 
-The specified accelerator is available on an allowlist-only basis for
-serving batch or online inferences.
+Der angegebene Beschleuniger ist nur auf Zulassungslistenbasis für die Bereitstellung von Batch- oder Onlineinferenzen verfügbar.
 
-If your job uses multiple types of GPUs, they must all be available in a single
-zone in your region. For example, you can't run a job in
-australia-southeast1 using NVIDIA Tesla P4 GPUs, NVIDIA Tesla T4 GPUs,
-and NVIDIA Tesla P100 GPUs. While all of these GPUs are available for
-jobs in australia-southeast1, no single zone in that region provides all
-three types of GPU. To learn more about the zone
-availability of GPUs, see
-GPU locations.
+Wenn Ihr Trainingsjob mehrere GPU-Typen verwendet, müssen diese alle in einer einzigen Zone in Ihrer Region verfügbar sein. In einer Region können mehrere GPU-Typen aufgeführt sein, auch wenn keine einzelne Zone in dieser Region alle diese Typen bietet. Weitere Informationen zur Zonenverfügbarkeit von GPUs finden Sie unter GPU-Standorte.
 
-Machine type requirements
+Anforderungen an den Maschinentyp
 
-In the me-west1 region, N1 series machine types are supported for online and
-custom prediction only when combined with an NVIDIA Tesla T4 GPU accelerator.
-Deploying a CPU-only N1 machine type in me-west1 isn't supported.
+In der Region me-west1 werden Maschinentypen der N1-Serie für Online- und benutzerdefinierte Vorhersagen nur in Kombination mit einem NVIDIA Tesla T4-GPU-Beschleuniger unterstützt.
+Die Bereitstellung eines N1-Maschinentyps nur mit CPU in me-west1 wird nicht unterstützt.
 
-BigQuery location requirements
+Standortanforderungen für BigQuery
 
-When you use a BigQuery table as a source for a managed tabular
-dataset or tabular inference data, it must conform to the following location
-requirements:
+Wenn Sie eine BigQuery-Tabelle als Quelle für ein verwaltetes tabellarisches Dataset oder tabellarische Inferenzdaten verwenden, muss sie die folgenden Standortanforderungen erfüllen:
 
-Americas
-BigQuery tables can be either multi-regional (for example,
-US) or regional (for example, us-central1).
-BigQuery views must be regional (for example, us-central1).
-If the table or view is not in the same project that the
-Agent Platform job is running in, make sure that
-Agent Platform has the correct roles.
+Nord- und Südamerika
+BigQuery-Tabellen können entweder multiregional (z. B. US) oder regional (z. B. us-central1) sein.
+BigQuery-Ansichten müssen regional sein (z. B. us-central1).
+Wenn sich die Tabelle oder Ansicht nicht im selben Projekt befindet, in dem der Gemini-Job ausgeführt wird, sorgen Sie dafür, dass Gemini die richtigen Rollen hat.
 
-Europe
-BigQuery tables and views must be regional (for example,
-europe-west4).
-Location: The region that your Agent Platform job runs in (for
-example, europe-west4).
-If the table or view is not in the same project that the
-Agent Platform job is running in, make sure that
-Agent Platform has the correct roles.
+Europa
+BigQuery-Tabellen und -Ansichten müssen regional sein (z. B. europe-west4).
+Standort: Die Region, in der Ihr Gemini-Job ausgeführt wird (z. B. europe-west4).
+Wenn sich die Tabelle oder Ansicht nicht im selben Projekt befindet, in dem der Gemini-Job ausgeführt wird, sorgen Sie dafür, dass Gemini die richtigen Rollen hat.
 
-Cloud Storage bucket requirements
+Anforderungen an Cloud Storage-Buckets
 
-Some Agent Platform tasks, such as importing data, use a
-Cloud Storage bucket.
+Einige Gemini-Aufgaben, z. B. das Importieren von Daten, verwenden einen Cloud Storage-Bucket.
 
-For best performance, we recommend that you use the following settings when
-creating a Cloud Storage bucket to use with Agent Platform:
+Für eine optimale Leistung empfehlen wir die Verwendung der folgenden Einstellungen beim Erstellen eines Cloud Storage-Bucket zur Verwendung mit Gemini:
 
-Location type: Region.
-Location: The region where you are using Agent Platform; for
-example, us-central1, europe-west4, or asia-east1.
-Storage class: Standard.
+Standorttyp: Region.
+Standort: Die Region, in der Sie Gemini verwenden. Beispiel: us-central1, europe-west4 oder asia-east1.
+Speicherklasse: Standard.
 
-For Agent Platform training jobs, buckets must be regional.
-If the bucket is not in the same project that the Agent Platform job
-is running in, make sure Agent Platform has
-the correct roles.
+Für Gemini-Trainingsjobs müssen Buckets regional sein.
+Wenn sich der Bucket nicht im selben Projekt befindet, in dem der Gemini-Job ausgeführt wird, sorgen Sie dafür, dass Gemini die richtigen Rollen hat.
 
-Restricting resource locations
+Ressourcenstandorte einschränken
 
-Organization policy administrators can restrict the regions available where you
-can use Agent Platform by creating a resource locations
-constraint. Read
-about how a resource locations constraint applies to
-Agent Platform
+Administratoren von Organisationsrichtlinien können die Regionen, in denen Sie Gemini verwenden können, durch Erstellen einer Beschränkung für Ressourcenstandorte einschränken. Informationen dazu, wie eine Einschränkung für Ressourcenstandorte auf Gemini angewendet wird
 
-What's next
+Nächste Schritte
 
-Learn about Google Cloud regions.
-Learn about
-Deployments and endpoints
-for Google and partner models and generative AI features.
-Learn about
-Supported locations for agents.
+Google Cloud -Regionen
+Bereitstellungen und Endpunkte für Google- und Partnermodelle sowie Funktionen basierend auf generativer KI
+Unterstützte Standorte für Agenten
 
-Send feedback
+Feedback geben
 
-Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-01 UTC.
+Sofern nicht anders angegeben, sind die Inhalte dieser Seite unter der Creative Commons Attribution 4.0 License und Codebeispiele unter der Apache 2.0 License lizenziert. Weitere Informationen finden Sie in den Websiterichtlinien von Google Developers. Java ist eine eingetragene Marke von Oracle und/oder seinen Partnern.
+Zuletzt aktualisiert: 2026-12-21 (UTC).
 
-Products and pricing
+Produkte und Preise
 
-See all products
+Alle Produkte ansehen
 
-Google Cloud pricing
+Google Cloud-Preise
 
 Google Cloud Marketplace
 
-Contact sales
+Vertrieb kontaktieren
 
 Support
 
-Community forums
+Community-Foren
 
 Support
 
-Release Notes
+Versionshinweise
 
-System status
+Systemstatus
 
-Resources
+Ressourcen
 
 GitHub
 
-Getting Started with Google Cloud
+Erste Schritte mit Google Cloud
 
-Code samples
+Codebeispiele
 
 Cloud Architecture Center
 
-Training and Certification
+Training und Zertifizierung
 
 Builders Hub
 
-Engage
+Engagieren
 
 Blog
 
 Events
 
-X (Twitter)
+X (Twitter)
 
-Google Cloud on YouTube
+Google Cloud auf YouTube
 
-Google Cloud Tech on YouTube
+YouTube-Kanal „Google Cloud Tech“
 
 Android
 
@@ -1152,21 +1077,21 @@ Firebase
 
 Google AI
 
-About Google
+Über Google
 
-Privacy
+Datenschutz
 
-Site terms
+Nutzungsbedingungen der Website
 
-Google Cloud terms
+Nutzungsbedingungen von Google Cloud
 
 Manage cookies
 
-Our third decade of climate action: join us
+Unser drittes Jahrzehnt im Einsatz für den Klimaschutz: Seien Sie dabei
 
-Sign up for the Google Cloud newsletter
+Google Cloud-Newsletter abonnieren
 
-Subscribe
+Abonnieren
 
 English
 

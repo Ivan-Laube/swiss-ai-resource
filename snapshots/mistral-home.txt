@@ -1,9 +1,5 @@
 Skip to content
 
-Get in touch
-
-Menu
-
 ResearchSovereign AI
 
 Cloud
@@ -16,85 +12,51 @@ Get in touch
 
 Try Vibe
 
-Why Sovereign AI
+Sovereign AIWhy Sovereign AIProducts
 
-Products
-
-Method
-
-Sovereign AI in practice
-
-Inference
-
-Compute
-
-Energy & utilities
-
-Manufacturing
-
-Financial services
-
-Public sector
-
-Cybersecurity
-
-All customers
-
-Blog
-
-Docs
-
-About us
-
-Careers
-
-ResearchSovereign AICloudCustomersCompany
-
-Why Sovereign AI
-
-Products
-
-Method
-
-Sovereign AI in practice
-
-Inference
-
-Compute
-
-Energy & utilities
-
-Manufacturing
-
-Financial services
-
-Public sector
-
-Cybersecurity
-
-All customers
-
-Blog
-
-Docs
-
-About us
-
-Careers
-
-Get in touchStart building
-
-Studio
+MethodSovereign AI in practiceProducts
 
 Vibe
 
+Studio
+
+ForgeCloudInferenceComputeCustomersEnergy & utilitiesManufacturingFinancial servicesPublic sectorCybersecurityAll customersCompanyBlogDocsAbout usCareersResearchSovereign AICloudCustomersCompanyWhy Sovereign AI
+
+Products
+
+MethodSovereign AI in practice
+
+Vibe
+
+Studio
+
+ForgeInferenceComputeEnergy & utilitiesManufacturingFinancial servicesPublic sectorCybersecurityAll customersBlogDocsAbout usCareers
+
+Get in touchStart building
+
+Vibe
+
+WorkCode
+
+Studio
+
+APIAgentsAudioDocument AIWorkflowsApps
+
 Pricing
 
-Mistral is #1 in Sovereign AI.Mistral is #1 in Sovereign AI.
+Search Mistral website
 
-Vibe for desktop
+Vibe
 
-Try Vibe
+Mistral Cloud
+
+Research
+
+Sovereign AI
+
+Mistral Discovery: Frontier AI in the hands of scientistsAll0Pages0Models0Customers0News0Loading...Unable to load search results.Try againNo resultsTry adjusting your search or filters to find what you are looking for.Mistral is #1 in Sovereign AI.Mistral is #1 in Sovereign AI.Mistral 5. Nano and Flash
+
+Mistral 5. Nano and Flash
 
 No one else should hold the strings to yourProcess knowledgeIntellectual propertyInventionDataCore product developmentQuality standardsDiscoveryProprietary AIPrivate code baseDecision logicEngineering practicesDesign tradeoffsMistral lets you decidehow AI works in your organization.Frontier open models
 
@@ -145,7 +107,21 @@ ResearchExplore the science and research behind Mistral’s frontier models.
 
 Sovereign AILearn about AI dependencies, where control matters, and what it takes to stay sovereign.
 
-CloudAccess models, regional inference, and dedicated compute on Mistral infrastructure.Build with usCustomersPartnersBrandPricingDive deeperCodingDocument intelligenceSpeechApplied AI servicesAll use casesCompanyTerms of ServicePrivacy PolicyPrivacy choicesData processing agreementTrust CenterLegal noticeGet Mistral Vibe
+CloudAccess models, regional inference, and dedicated compute on Mistral infrastructure.Build with usCustomersPartnersBrandPricingDive deeperCodingDocument intelligenceSpeechApplied AI servicesAll use casesCompanyTerms of ServicePrivacy PolicyPrivacy choicesData processing agreementTrust CenterLegal noticeGet Mistral VibeDownload for macOSDownload for WindowsDownload for LinuxDownload for iOSDownload for Android
+
+macOS
+
+Windows
+
+Linux (AppImage)
+
+Linux (Debian, Ubuntu)
+
+iOS
+
+Android
+
+All platforms
 
 Mistral AI © 2026
 

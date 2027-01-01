@@ -1,13 +1,14 @@
 {
-  "acted_at": "2026-12-02T01:18:14.382Z",
+  "acted_at": "2027-01-01T14:35:06.601Z",
   "dry_run": false,
-  "verified_date": "2026-12-02",
+  "verified_date": "2027-01-01",
   "bumped": [
     {
-      "slug": "finma-ai-expectations",
+      "slug": "ndsg-ai-basics",
       "source_ids": [
-        "finma-guidance-08-2024-news",
-        "finma-guidance-08-2024-pdf"
+        "edoeb-dsg-ki-update",
+        "edoeb-ki-und-datenschutz",
+        "fedlex-dsg"
       ],
       "reason": "unchanged"
     }
@@ -16,19 +17,13 @@
     {
       "slug": "ai-procurement-checklist",
       "source_ids": [
-        "anthropic-ai-fluency",
-        "edoeb-ki-und-datenschutz",
-        "eur-lex-ai-act-de"
+        "anthropic-ai-fluency"
       ],
       "reason": "material"
     },
     {
       "slug": "ai-security-risks",
       "source_ids": [
-        "bacs-ceo-betrug",
-        "bacs-meldepflicht",
-        "bacs-woche-2024-14-deepfake-chef",
-        "bacs-woche-2026-04-dringende-ueberweisung",
         "owasp-llm01-prompt-injection",
         "owasp-llm06-excessive-agency"
       ],
@@ -37,16 +32,14 @@
     {
       "slug": "eu-ai-act-swiss-exporters",
       "source_ids": [
-        "consilium-digital-omnibus-ai",
-        "eur-lex-ai-act-de",
-        "eur-lex-ai-act-en"
+        "consilium-digital-omnibus-ai"
       ],
       "reason": "material"
     },
     {
-      "slug": "ndsg-ai-basics",
+      "slug": "finma-ai-expectations",
       "source_ids": [
-        "edoeb-ki-und-datenschutz"
+        "finma-guidance-08-2024-news"
       ],
       "reason": "material"
     },
@@ -60,27 +53,41 @@
   ],
   "skipped_slugs": [],
   "bumped_files": [
-    "content/de/finma-ai-expectations.md",
-    "content/en/finma-ai-expectations.md",
-    "content/fr/finma-ai-expectations.md",
-    "content/it/finma-ai-expectations.md"
+    "content/de/ndsg-ai-basics.md",
+    "content/en/ndsg-ai-basics.md",
+    "content/fr/ndsg-ai-basics.md",
+    "content/it/ndsg-ai-basics.md"
   ],
   "material_files": [
+    "data/vendors.json",
     "snapshots/_act/material-brief.md",
     "snapshots/_act/pr-body.md"
   ],
   "brief_path": "snapshots/_act/material-brief.md",
-  "vendors_bumped": [],
-  "vendors_material": [
+  "vendors_bumped": [
     {
       "vendor_id": "aleph-alpha",
       "source_ids": [
         "aleph-alpha-pga"
       ],
-      "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zSH4R5XpCW3Ypvv8E\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zSH4R5XpCW3Ypvv8E\"}"
+      "reason": "unchanged"
     },
+    {
+      "vendor_id": "ibm-watsonx",
+      "source_ids": [
+        "ibm-watsonx-home"
+      ],
+      "reason": "unchanged"
+    },
+    {
+      "vendor_id": "swisscom-ai",
+      "source_ids": [
+        "swisscom-ai-platform"
+      ],
+      "reason": "unchanged"
+    }
+  ],
+  "vendors_material": [
     {
       "vendor_id": "anthropic",
       "source_ids": [
@@ -88,8 +95,8 @@
         "anthropic-regional-compliance"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zUKM4iDbJtknbkj4u\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zUKM4iDbJtknbkj4u\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2SrmRVjpwZY9FTPeG\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2SrmRVjpwZY9FTPeG\"}"
     },
     {
       "vendor_id": "aws-bedrock",
@@ -97,8 +104,8 @@
         "aws-bedrock-security"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zWMdchaJX7oJxo7Z7\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zWMdchaJX7oJxo7Z7\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2UvndHTJkLXEjdr2G\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2UvndHTJkLXEjdr2G\"}"
     },
     {
       "vendor_id": "cohere",
@@ -107,8 +114,8 @@
         "cohere-trust"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zYPAuF4hbmKsG2b5k\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zYPAuF4hbmKsG2b5k\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2X4mQLuvXF7PnqPGX\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2X4mQLuvXF7PnqPGX\"}"
     },
     {
       "vendor_id": "deepl",
@@ -117,8 +124,8 @@
         "deepl-pro-security"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zaSgz986tXdi9wEJy\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zaSgz986tXdi9wEJy\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2ZB2iZzVZJBipK1Qd\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2ZB2iZzVZJBipK1Qd\"}"
     },
     {
       "vendor_id": "exoscale",
@@ -127,8 +134,8 @@
         "exoscale-compliance"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zcVDjNckerBVqMGL2\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zcVDjNckerBVqMGL2\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2bJGGrThEXGdChszF\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2bJGGrThEXGdChszF\"}"
     },
     {
       "vendor_id": "google-cloud",
@@ -137,8 +144,8 @@
         "google-cloud-ml-locations"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zeWXNYi16SiW3VU85\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zeWXNYi16SiW3VU85\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2dRm1r15PkLZmoPae\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2dRm1r15PkLZmoPae\"}"
     },
     {
       "vendor_id": "huggingface",
@@ -146,17 +153,8 @@
         "huggingface-security"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zgXowc2xXVF7iTN7u\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zgXowc2xXVF7iTN7u\"}"
-    },
-    {
-      "vendor_id": "ibm-watsonx",
-      "source_ids": [
-        "ibm-watsonx-home"
-      ],
-      "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1ziZrX4Stt2rLoQi7d\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1ziZrX4Stt2rLoQi7d\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2fUJ4VXqDSWPkP4HS\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2fUJ4VXqDSWPkP4HS\"}"
     },
     {
       "vendor_id": "infomaniak",
@@ -164,26 +162,28 @@
         "infomaniak-trust"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zkbddYnLd8tx6jq1y\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zkbddYnLd8tx6jq1y\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2hdGKTsN4y7f7BYAK\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2hdGKTsN4y7f7BYAK\"}"
     },
     {
       "vendor_id": "microsoft-azure",
       "source_ids": [
-        "microsoft-azure-openai-privacy"
+        "microsoft-azure-openai-privacy",
+        "microsoft-dpa"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1znyWHtqk5xDoLizY7\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1znyWHtqk5xDoLizY7\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2joF8pU6uKbYGsqdH\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2joF8pU6uKbYGsqdH\"}"
     },
     {
       "vendor_id": "mistral",
       "source_ids": [
+        "mistral-dpa",
         "mistral-home"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zq7VNscWU9rdJGPkA\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zq7VNscWU9rdJGPkA\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2mvVWEe9Z6KX1NYVN\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2mvVWEe9Z6KX1NYVN\"}"
     },
     {
       "vendor_id": "openai",
@@ -192,8 +192,8 @@
         "openai-dpa"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zs9Y1JrKEwTQXVN8Y\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zs9Y1JrKEwTQXVN8Y\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2p3EZ3nG27EuZQwGZ\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2p3EZ3nG27EuZQwGZ\"}"
     },
     {
       "vendor_id": "ovhcloud",
@@ -201,30 +201,23 @@
         "ovhcloud-ai-endpoints"
       ],
       "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zuE44bC6GmXfmg6Ge\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zuE44bC6GmXfmg6Ge\"}"
-    },
-    {
-      "vendor_id": "swisscom-ai",
-      "source_ids": [
-        "swisscom-ai-platform"
-      ],
-      "fields_changed": [],
-      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zwEr8V3WMTNzDCPoy\"}",
-      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chc1zwEr8V3WMTNzDCPoy\"}"
+      "extract_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2rEC4LfjujULSiswm\"}",
+      "rationale": "Parse/API failure; no field patches applied: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cibs2rEC4LfjujULSiswm\"}"
     }
   ],
   "vendors_skipped": [],
-  "vendor_files": [],
+  "vendor_files": [
+    "data/vendors.json"
+  ],
   "summary": {
     "bumped": 1,
     "material": 5,
     "skipped": 0,
     "bumped_files": 4,
-    "material_files": 2,
-    "vendors_bumped": 0,
-    "vendors_material": 15,
+    "material_files": 3,
+    "vendors_bumped": 3,
+    "vendors_material": 12,
     "vendors_skipped": 0,
-    "vendor_files": 0
+    "vendor_files": 1
   }
 }

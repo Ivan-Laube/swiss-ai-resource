@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T01:18:26.979Z",
+  "checked_at": "2027-01-01T14:35:24.835Z",
   "dry_run": false,
   "results": [
     {
@@ -241,7 +241,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32024R1689",
       "ok": true,
-      "http_status": 200,
+      "http_status": 202,
       "reused_from_run": true,
       "sources": [
         {
@@ -381,7 +381,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
       "ok": true,
-      "http_status": 200,
+      "http_status": 202,
       "reused_from_run": true,
       "sources": [
         {

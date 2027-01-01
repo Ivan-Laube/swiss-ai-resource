@@ -66,7 +66,7 @@ Vector DatabasesStore and search AI embeddings
 
 Object Storage
 
-Object StorageS3-compatible storage across 8 European zones
+Object StorageS3-compatible storage across 9 European zones
 
 Archival StorageNewCold archives and long-term backups
 
@@ -112,6 +112,8 @@ Private Networking
 
 VPCNewVirtual Private Cloud: subnets, routing, Security Groups
 
+Private ConnectDedicated link from your infrastructure
+
 DNS and Content Delivery
 
 DNSAnycast resolution at low latency
@@ -124,7 +126,7 @@ Key Management ServiceNewCreate and control your own encryption keys
 
 IAMRoles, API keys and fine-grained access control
 
-Audit TrailsA record of every action taken on your account
+Audit TrailA record of every action taken on your account
 
 EncryptionEncryption at rest and in transit
 
@@ -362,7 +364,7 @@ Store any volume of data in Europe
 
 Object Storage
 
-Object StorageS3-compatible storage across 8 European zones
+Object StorageS3-compatible storage across 9 European zones
 
 Archival StorageNewCold archives and long-term backups
 
@@ -420,6 +422,8 @@ Private Networking
 
 VPCNewVirtual Private Cloud: subnets, routing, Security Groups
 
+Private ConnectDedicated link from your infrastructure
+
 DNS and Content Delivery
 
 DNSAnycast resolution at low latency
@@ -438,7 +442,7 @@ Key Management ServiceNewCreate and control your own encryption keys
 
 IAMRoles, API keys and fine-grained access control
 
-Audit TrailsA record of every action taken on your account
+Audit TrailA record of every action taken on your account
 
 EncryptionEncryption at rest and in transit
 
@@ -763,6 +767,8 @@ Networking Overview
 
 VPCNew
 
+Private Connect
+
 DNS
 
 CDN
@@ -773,7 +779,7 @@ Key Management ServiceNew
 
 IAM
 
-Audit Trails
+Audit Trail
 
 Encryption
 

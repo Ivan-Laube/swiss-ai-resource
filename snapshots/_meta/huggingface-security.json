@@ -2,13 +2,13 @@
   "id": "huggingface-security",
   "url": "https://huggingface.co/docs/hub/main/security",
   "fetched_url": "https://huggingface.co/docs/hub/main/security",
-  "fetched_at": "2026-12-02T01:17:36.701Z",
+  "fetched_at": "2027-01-01T14:34:30.607Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "25d7e49158ddafefd24a2214cecff924fa81e3c526a4a64e92e6141a22e71513",
-  "byte_length": 4855,
+  "sha256": "b9ca6ca5ad948a5970a51d0f2c3bd74b181efbc6f4641462ce3f3f0e1fa16f7f",
+  "byte_length": 4886,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:36.701Z",
+  "last_ok_at": "2027-01-01T14:34:30.607Z",
   "attempt": "bot"
 }

@@ -2,13 +2,13 @@
   "id": "exoscale-compliance",
   "url": "https://www.exoscale.com/compliance/",
   "fetched_url": "https://www.exoscale.com/compliance/",
-  "fetched_at": "2026-12-02T01:17:41.148Z",
+  "fetched_at": "2027-01-01T14:34:34.265Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "6a466937021ed68ad3ab3fe1e222a08a8ded2b289a72c2cb5aee27eae056f35b",
-  "byte_length": 19004,
+  "sha256": "56a941ef92ca0e22c2af724ee35699a2f9f7d3713f25a25d42002b07bb00cad2",
+  "byte_length": 19130,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:41.148Z",
+  "last_ok_at": "2027-01-01T14:34:34.265Z",
   "attempt": "bot"
 }

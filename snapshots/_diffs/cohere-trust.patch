@@ -2,76 +2,23 @@ Index: snapshots/cohere-trust.txt
 ===================================================================
 --- snapshots/cohere-trust.txt
 +++ snapshots/cohere-trust.txt
-@@ -1,5 +1,3 @@
--Cohere Inc | Trust Center
+@@ -202,9 +202,6 @@
+ Vulnerability Management
+ 
+ Vulnerability and Patch Management Policy
 -
- Compliance
- Resources
- Subprocessors
-@@ -174,16 +172,16 @@
- 
- Configuration and Asset Management Policy
- 
--View 3 more controls
-+View 2 more controls
- Availability
- 
- Backup Restoration Testing
- 
- Automated Backup Process
- 
--Uptime and Availability Monitoring
-+Testing the Business Continuity and Disaster Recovery Plan
- 
--View 2 more controls
-+View 1 more control
- Organizational Management
- 
- Acceptable Use Policy
-@@ -215,13 +213,13 @@
- 
- Risk Assessment
- 
--Vendor Risk Assessment
+-Third-Party Penetration Test
 -
- Risk Assessment
+ Incident Response
  
- Vendor Risk Management Policy
+ Incident Response Plan Testing
+@@ -325,9 +322,6 @@
+ Vulnerability and Patch Management Policy
+ A Vulnerability Management and Patch Management Policy outlines the processes to efficiently respond to identified vulnerabilities.
  
--View 2 more controls
-+Vendor Due Diligence Review
-+
-+View 1 more control
- Network Security
- 
- Automated Alerting for Security Events
-@@ -259,9 +257,6 @@
- Secure Development Policy
- A Secure Development Policy defines the requirements for secure software and system development and maintenance.
- 
--Software Change Testing
--Software changes are tested prior to being deployed into production.
+-Third-Party Penetration Test
+-A 3rd party is engaged to conduct a network and application penetration test of the production environment at least annually. Critical and high-risk findings are tracked through resolution.
 -
- Segregation of Environments
- Development, staging, and production environments are segregated.
+ Incident Response
  
-@@ -273,9 +268,6 @@
- Automated Backup Process
- Full backups are performed and retained in accordance with the Business Continuity and Disaster Recovery Policy.
- 
--Uptime and Availability Monitoring
--System tools monitors for uptime and availability based on predetermined criteria.
--
- Testing the Business Continuity and Disaster Recovery Plan
- The Business Continuity and Disaster Recovery Plan is periodically tested via tabletop exercises or equivalents. When necessary, Management makes changes to the Business Continuity and Disaster Recovery Plan based on the test results.
- 
-@@ -346,9 +338,6 @@
- 
- Risk Assessment
- 
--Vendor Risk Assessment
--New vendors are assessed in accordance with the Vendor Risk Management Policy prior to engaging with the vendor. Reassessment occurs at least annually.
--
- Risk Assessment
- Formal risk assessments are performed, which includes the identification of relevant internal and external threats related to security, availability, confidentiality, and fraud, and an analysis of risks associated with those threats.
- 
+ Incident Response Plan Testing

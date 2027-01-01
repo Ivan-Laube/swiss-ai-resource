@@ -2,42 +2,146 @@ Index: snapshots/mistral-home.txt
 ===================================================================
 --- snapshots/mistral-home.txt
 +++ snapshots/mistral-home.txt
-@@ -1,3 +1,5 @@
-+Skip to content
-+
- Get in touch
+@@ -1,9 +1,5 @@
+ Skip to content
  
- Menu
-@@ -12,7 +14,7 @@
+-Get in touch
+-
+-Menu
+-
+ ResearchSovereign AI
  
- Get in touch
+ Cloud
+@@ -16,86 +12,52 @@
  
--Login
-+Try Vibe
+ Try Vibe
  
- Why Sovereign AI
+-Why Sovereign AI
++Sovereign AIWhy Sovereign AIProducts
  
-@@ -80,16 +82,20 @@
+-Products
++MethodSovereign AI in practiceProducts
  
- Careers
+-Method
++Vibe
  
--Get in touchLogin
+-Sovereign AI in practice
++Studio
+ 
+-Inference
++ForgeCloudInferenceComputeCustomersEnergy & utilitiesManufacturingFinancial servicesPublic sectorCybersecurityAll customersCompanyBlogDocsAbout usCareersResearchSovereign AICloudCustomersCompanyWhy Sovereign AI
+ 
+-Compute
+-
+-Energy & utilities
+-
+-Manufacturing
+-
+-Financial services
+-
+-Public sector
+-
+-Cybersecurity
+-
+-All customers
+-
+-Blog
+-
+-Docs
+-
+-About us
+-
+-Careers
+-
+-ResearchSovereign AICloudCustomersCompany
+-
+-Why Sovereign AI
+-
+ Products
+ 
+-Method
++MethodSovereign AI in practice
+ 
+-Sovereign AI in practice
++Vibe
+ 
+-Inference
++Studio
+ 
+-Compute
++ForgeInferenceComputeEnergy & utilitiesManufacturingFinancial servicesPublic sectorCybersecurityAll customersBlogDocsAbout usCareers
+ 
+-Energy & utilities
 +Get in touchStart building
  
- Studio
+-Manufacturing
++Vibe
  
- Vibe
+-Financial services
++WorkCode
  
--Mistral is #1 in Sovereign AI.Le Chonk: Built for Coders, Trusted by Defenders.
+-Public sector
++Studio
+ 
+-Cybersecurity
++APIAgentsAudioDocument AIWorkflowsApps
+ 
+-All customers
 +Pricing
  
--Le Chonk: Built for Coders, Trusted by Defenders.
-+Mistral is #1 in Sovereign AI.Mistral is #1 in Sovereign AI.
+-Blog
++Search Mistral website
  
-+Vibe for desktop
-+
-+Try Vibe
+-Docs
+-
+-About us
+-
+-Careers
+-
+-Get in touchStart building
+-
+-Studio
+-
+ Vibe
+ 
+-Pricing
++Mistral Cloud
+ 
+-Mistral is #1 in Sovereign AI.Mistral is #1 in Sovereign AI.
++Research
+ 
+-Vibe for desktop
++Sovereign AI
+ 
+-Try Vibe
++Mistral Discovery: Frontier AI in the hands of scientistsAll0Pages0Models0Customers0News0Loading...Unable to load search results.Try againNo resultsTry adjusting your search or filters to find what you are looking for.Mistral is #1 in Sovereign AI.Mistral is #1 in Sovereign AI.Mistral 5. Nano and Flash
+ 
++Mistral 5. Nano and Flash
 +
  No one else should hold the strings to yourProcess knowledgeIntellectual propertyInventionDataCore product developmentQuality standardsDiscoveryProprietary AIPrivate code baseDecision logicEngineering practicesDesign tradeoffsMistral lets you decidehow AI works in your organization.Frontier open models
  
  Frontier open models
+@@ -145,8 +107,22 @@
+ 
+ Sovereign AILearn about AI dependencies, where control matters, and what it takes to stay sovereign.
+ 
+-CloudAccess models, regional inference, and dedicated compute on Mistral infrastructure.Build with usCustomersPartnersBrandPricingDive deeperCodingDocument intelligenceSpeechApplied AI servicesAll use casesCompanyTerms of ServicePrivacy PolicyPrivacy choicesData processing agreementTrust CenterLegal noticeGet Mistral Vibe
++CloudAccess models, regional inference, and dedicated compute on Mistral infrastructure.Build with usCustomersPartnersBrandPricingDive deeperCodingDocument intelligenceSpeechApplied AI servicesAll use casesCompanyTerms of ServicePrivacy PolicyPrivacy choicesData processing agreementTrust CenterLegal noticeGet Mistral VibeDownload for macOSDownload for WindowsDownload for LinuxDownload for iOSDownload for Android
+ 
++macOS
++
++Windows
++
++Linux (AppImage)
++
++Linux (Debian, Ubuntu)
++
++iOS
++
++Android
++
++All platforms
++
+ Mistral AI © 2026
+ 
+ English

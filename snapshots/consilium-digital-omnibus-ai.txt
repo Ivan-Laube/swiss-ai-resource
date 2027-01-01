@@ -5,9 +5,9 @@ Direct access to search menu (press "Enter")
 
 EN - English
 
-FR - français
-
 EN - English
+
+FR - français
 
 News
 
@@ -728,7 +728,7 @@ IMCO
 
 15/04/2026
 
-Inter Ikea Systems BV
+Intric
 
 KOKALARI Arba
 
@@ -738,7 +738,7 @@ IMCO
 
 15/04/2026
 
-Intric
+Inter Ikea Systems BV
 
 MCNAMARA Michael
 

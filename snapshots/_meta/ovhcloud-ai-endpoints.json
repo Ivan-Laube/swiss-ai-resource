@@ -2,13 +2,13 @@
   "id": "ovhcloud-ai-endpoints",
   "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities",
   "fetched_url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities",
-  "fetched_at": "2026-12-02T01:17:42.712Z",
+  "fetched_at": "2027-01-01T14:34:36.220Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "9c1a5ddfc0a92a4c89eaab190d36374afc23ccfc001060c46014fdfe50c497b4",
-  "byte_length": 122280,
+  "sha256": "94dbdec7e88a33bcdceed08ec4cc79847c7467acf3d269dbedec7ed16ebbd6e7",
+  "byte_length": 124124,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:42.712Z",
+  "last_ok_at": "2027-01-01T14:34:36.220Z",
   "attempt": "bot"
 }

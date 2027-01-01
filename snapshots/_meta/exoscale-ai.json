@@ -2,13 +2,13 @@
   "id": "exoscale-ai",
   "url": "https://www.exoscale.com/ai-cloud-infrastructure/",
   "fetched_url": "https://www.exoscale.com/ai-cloud-infrastructure/",
-  "fetched_at": "2026-12-02T01:17:42.087Z",
+  "fetched_at": "2027-01-01T14:34:35.530Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "39b3c74f125bd695e38e527b9e9032d5cb4dcf5760a01e87c4d703f6054bb1a3",
-  "byte_length": 19234,
+  "sha256": "220c36024a882886f703e94ddc4adddad396bd71dc4936ec555a71ea6ad7c10a",
+  "byte_length": 19360,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:42.087Z",
+  "last_ok_at": "2027-01-01T14:34:35.530Z",
   "attempt": "bot"
 }

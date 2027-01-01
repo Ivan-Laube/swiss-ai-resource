@@ -2,13 +2,13 @@
   "id": "anthropic-regional-compliance",
   "url": "https://claude.com/regional-compliance",
   "fetched_url": "https://claude.com/regional-compliance",
-  "fetched_at": "2026-12-02T01:17:24.796Z",
+  "fetched_at": "2027-01-01T14:34:14.932Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "8707e4136185a40238927a75f3640e9b6fc633d4d2a0acff3b8826bde36d0da9",
-  "byte_length": 10045,
+  "sha256": "164aa8a42ccc3afff8cd4e23e0b31cd8847e0f36ed40b0f631a8dd21992ef2ad",
+  "byte_length": 9162,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:24.796Z",
+  "last_ok_at": "2027-01-01T14:34:14.932Z",
   "attempt": "bot"
 }

@@ -2,13 +2,13 @@
   "id": "finma-guidance-08-2024-news",
   "url": "https://www.finma.ch/en/news/2024/12/20241218-mm-finma-am-08-24/",
   "fetched_url": "https://www.finma.ch/en/news/2024/12/20241218-mm-finma-am-08-24/",
-  "fetched_at": "2026-12-02T01:17:19.758Z",
+  "fetched_at": "2027-01-01T14:34:07.116Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "656cb4410b57014d0fd6ce8f056e0633e568dbc6f10e171181f76dff7c30ff7a",
+  "sha256": "d6924ffe607bf893dc5685f9cbef91ba2cf8fdfbf11f9979aa5c38eaf188d972",
   "byte_length": 8477,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:19.758Z",
+  "last_ok_at": "2027-01-01T14:34:07.116Z",
   "attempt": "bot"
 }

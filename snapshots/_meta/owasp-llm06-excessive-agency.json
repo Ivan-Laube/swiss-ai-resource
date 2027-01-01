@@ -2,13 +2,13 @@
   "id": "owasp-llm06-excessive-agency",
   "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
   "fetched_url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
-  "fetched_at": "2026-12-02T01:17:49.212Z",
+  "fetched_at": "2027-01-01T14:34:44.729Z",
   "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
-  "sha256": "bf70c92b56cf7371f459baa157f1aa1aae6c7db1e1fc6396993cdb8f57350235",
-  "byte_length": 12261,
+  "sha256": "41d165efeeb81d469fae3aaf8b88967d5711a230379070459e22d435debb7b72",
+  "byte_length": 12244,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:49.212Z",
+  "last_ok_at": "2027-01-01T14:34:44.729Z",
   "attempt": "bot"
 }

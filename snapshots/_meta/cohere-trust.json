@@ -2,13 +2,13 @@
   "id": "cohere-trust",
   "url": "https://trustcenter.cohere.com/",
   "fetched_url": "https://trustcenter.cohere.com/",
-  "fetched_at": "2026-12-02T01:17:37.295Z",
+  "fetched_at": "2027-01-01T14:34:31.337Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "2fb926d6c3b43cae8f847922b734759cbb44b1ac4daa4b9f6b1e23091a8afaf4",
-  "byte_length": 16907,
+  "sha256": "990024d93710dd50b74f80339e956cc82f32096a3b32d6293f2fcb4e1876fd49",
+  "byte_length": 16656,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:37.295Z",
+  "last_ok_at": "2027-01-01T14:34:31.337Z",
   "attempt": "bot"
 }

@@ -33,7 +33,7 @@ Licensing program guides
 Software development companies
 Microsoft solution providers
 Services Provider License Agreement (SPLA)
-Microsoft Partner Network
+Microsoft AI Cloud Partner Program
 
 Find a Microsoft partner
 For SMBs
@@ -46,7 +46,7 @@ For Nonprofit organizations
 
 Tools and resources
 Product fulfillment
-Volume Licensing Service Center (VLSC)
+Microsoft 365 admin center
 VLSC training and resources
 Business Center (for MPSA customers)
 Business Center training and resources
@@ -57,7 +57,7 @@ Getting Software Assurance
 Resources
 
 Contact a Volume Licensing Activation Center
-Access the Volume Licensing Service Center
+Microsoft 365 admin center
 Find training and resources for the VLSC
 Contact Support for the Volume Licensing Service Center
 
@@ -472,6 +472,14 @@ November
 2026
 
 Portuguese (Brazil)
+
+Microsoft Product and Services Data Protection Addendum (WW)
+
+November
+01
+2026
+
+Arabic
 
 Microsoft Product and Services Data Protection Addendum (WW)
 

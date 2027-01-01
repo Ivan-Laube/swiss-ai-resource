@@ -2,13 +2,13 @@
   "id": "owasp-llm01-prompt-injection",
   "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
   "fetched_url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
-  "fetched_at": "2026-12-02T01:17:48.732Z",
+  "fetched_at": "2027-01-01T14:34:44.084Z",
   "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
-  "sha256": "c0c7b1f1a171104fab9c46aab875e24e27e5bf3e2f18ebecba582204dfd73cb3",
-  "byte_length": 12912,
+  "sha256": "40c26b5f6f023332dd6a4ae72d4f3dbe254cc707f686594e95f496a4faf87579",
+  "byte_length": 12895,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:48.732Z",
+  "last_ok_at": "2027-01-01T14:34:44.084Z",
   "attempt": "bot"
 }

@@ -2,13 +2,13 @@
   "id": "anthropic-certifications",
   "url": "https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained",
   "fetched_url": "https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained",
-  "fetched_at": "2026-12-02T01:17:25.551Z",
+  "fetched_at": "2027-01-01T14:34:15.816Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "sha256": "b5b6d031b29673bada4499578e7bd0271e879925373e69eae7e3386d4eb13858",
-  "byte_length": 1673,
+  "sha256": "ce84e0effd31a6aeba0972c464710c131bde0945018e5bf1b79a334a956e8527",
+  "byte_length": 1728,
   "ok": true,
   "consecutive_failures": 0,
-  "last_ok_at": "2026-12-02T01:17:25.551Z",
+  "last_ok_at": "2027-01-01T14:34:15.816Z",
   "attempt": "bot"
 }
